@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" fill="none">
+  <rect width="480" height="240" fill="#FFF7ED"/>
+  <circle cx="420" cy="40" r="90" fill="#C2410C" fill-opacity="0.12"/>
+  <g transform="translate(80, 10)"><ellipse cx="160" cy="128" rx="68" ry="42" fill="#9A3412"/><ellipse cx="160" cy="120" rx="58" ry="32" fill="#EA580C"/><circle cx="144" cy="116" r="10" fill="#FEF3C7"/><circle cx="172" cy="124" r="10" fill="#FEF3C7"/><path d="M152 104c6-6 14-6 20 0" stroke="#16A34A" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+  <rect x="24" y="194" width="172" height="28" rx="14" fill="#C2410C"/>
+  <text x="110" y="212" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Rich Indian Curry</text>
+</svg>

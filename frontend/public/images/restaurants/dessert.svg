@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" fill="none">
+  <rect width="480" height="240" fill="#FDF2F8"/>
+  <circle cx="420" cy="40" r="90" fill="#DB2777" fill-opacity="0.12"/>
+  <g transform="translate(80, 10)"><path d="M100 156h120v-40c0-10-12-18-60-18s-60 8-60 18v40z" fill="#F472B6"/><rect x="96" y="154" width="128" height="14" rx="7" fill="#BE185D"/><circle cx="160" cy="82" r="12" fill="#DC2626"/><path d="M160 70c4-8 12-12 18-10" stroke="#16A34A" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+  <rect x="24" y="194" width="172" height="28" rx="14" fill="#DB2777"/>
+  <text x="110" y="212" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Cakes & Mithai</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" fill="none">
+  <rect width="480" height="240" fill="#FFF7ED"/>
+  <circle cx="420" cy="40" r="90" fill="#EA580C" fill-opacity="0.12"/>
+  <g transform="translate(80, 10)"><ellipse cx="160" cy="122" rx="74" ry="28" fill="#FDBA74"/><path d="M94 122c0 34 29 52 66 52s66-18 66-52H94z" fill="#EA580C"/><ellipse cx="160" cy="116" rx="60" ry="18" fill="#FEF3C7"/><circle cx="142" cy="114" r="5" fill="#B45309"/><circle cx="174" cy="118" r="6" fill="#DC2626"/><circle cx="158" cy="110" r="4" fill="#15803D"/><path d="M134 74c-4-10 4-16 0-24M160 70c-4-10 4-16 0-24M186 74c-4-10 4-16 0-24" stroke="#EA580C" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+  <rect x="24" y="194" width="172" height="28" rx="14" fill="#EA580C"/>
+  <text x="110" y="212" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Biryani & Handi</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" fill="none">
+  <rect width="480" height="240" fill="#ECFDF5"/>
+  <circle cx="420" cy="40" r="90" fill="#059669" fill-opacity="0.12"/>
+  <g transform="translate(80, 10)"><path d="M88 118h144c-6 36-34 56-72 56s-66-20-72-56z" fill="#10B981"/><circle cx="130" cy="104" r="20" fill="#4ADE80"/><circle cx="170" cy="98" r="22" fill="#22C55E"/><circle cx="196" cy="108" r="16" fill="#F97316"/><circle cx="150" cy="112" r="8" fill="#EF4444"/></g>
+  <rect x="24" y="194" width="172" height="28" rx="14" fill="#059669"/>
+  <text x="110" y="212" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Fresh Healthy Bowl</text>
+</svg>

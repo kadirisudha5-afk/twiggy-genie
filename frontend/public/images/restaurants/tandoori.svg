@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" fill="none">
+  <rect width="480" height="240" fill="#FFF1F2"/>
+  <circle cx="420" cy="40" r="90" fill="#BE123C" fill-opacity="0.12"/>
+  <g transform="translate(80, 10)"><rect x="84" y="106" width="152" height="10" rx="5" fill="#78716C"/><rect x="108" y="92" width="24" height="38" rx="8" fill="#DC2626"/><rect x="148" y="92" width="24" height="38" rx="8" fill="#EA580C"/><rect x="188" y="92" width="24" height="38" rx="8" fill="#DC2626"/><circle cx="140" cy="111" r="6" fill="#22C55E"/><circle cx="180" cy="111" r="6" fill="#FACC15"/></g>
+  <rect x="24" y="194" width="172" height="28" rx="14" fill="#BE123C"/>
+  <text x="110" y="212" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Tandoor & Kebabs</text>
+</svg>

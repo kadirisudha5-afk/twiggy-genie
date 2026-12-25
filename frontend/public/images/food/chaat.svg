@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+  <rect width="320" height="220" rx="18" fill="#FFFBEB"/>
+  <circle cx="275" cy="36" r="48" fill="#EA580C" fill-opacity="0.08"/>
+  <circle cx="42" cy="192" r="56" fill="#EA580C" fill-opacity="0.08"/>
+  <circle cx="124" cy="120" r="24" fill="#F59E0B"/><circle cx="164" cy="112" r="26" fill="#FBBF24"/><circle cx="196" cy="124" r="22" fill="#F59E0B"/><circle cx="164" cy="106" r="10" fill="#16A34A"/><circle cx="126" cy="116" r="8" fill="#DC2626"/>
+  <text x="160" y="198" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700" fill="#78350F">Street Food & Chaat</text>
+</svg>
