@@ -17,7 +17,7 @@ def test_dataset_counts_relationships_and_idempotency(seeded_database) -> None:
     try:
         counts = verify_dataset_counts(session)
         assert counts["restaurants"] == 120
-        assert counts["dishes"] >= 1500
+        assert counts["dishes"] == 2118
         assert counts["orphan_dishes"] == 0
         assert counts["duplicate_dishes_within_restaurant"] == 0
         assert counts["valid"] is True

@@ -1,17 +1,23 @@
 import { useMemo, useState } from "react";
-import type { Dish } from "../../types/api";
+import type { CartItem, Dish } from "../../types/api";
 import { MenuCard } from "./MenuCard";
 
 export function MenuList({
   dishes,
+  cartItemsByDishId = {},
   restaurantClosed,
   addingDishId,
+  isUpdating,
   onAdd,
+  onUpdateQty,
 }: {
   dishes: Dish[];
+  cartItemsByDishId?: Record<string, CartItem>;
   restaurantClosed?: boolean;
   addingDishId?: string | null;
+  isUpdating?: boolean;
   onAdd: (dish: Dish) => void;
+  onUpdateQty?: (itemId: string, quantity: number) => void;
 }) {
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
 
@@ -93,9 +99,12 @@ export function MenuList({
               <MenuCard
                 key={d.id}
                 dish={d}
+                cartItem={cartItemsByDishId[d.id]}
                 restaurantClosed={restaurantClosed}
                 isAdding={addingDishId === d.id}
+                isUpdating={isUpdating}
                 onAdd={onAdd}
+                onUpdateQty={onUpdateQty}
               />
             ))}
           </div>

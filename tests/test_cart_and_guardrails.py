@@ -83,7 +83,7 @@ def test_cart_rejects_closed_restaurant_diet_and_allergens(client, register_and_
     cart = ok_resp.json()
     assert cart["restaurant_id"] == "R001"
     assert cart["item_count"] == 2
-    assert cart["subtotal_inr"] == 490.0
+    assert cart["subtotal_inr"] == 686.0
     item_id = cart["items"][0]["item_id"]
 
     # Update quantity by item_id
@@ -94,7 +94,7 @@ def test_cart_rejects_closed_restaurant_diet_and_allergens(client, register_and_
     )
     assert upd_resp.status_code == 200
     assert upd_resp.json()["item_count"] == 3
-    assert upd_resp.json()["subtotal_inr"] == 735.0
+    assert upd_resp.json()["subtotal_inr"] == 1029.0
 
     # Delete item by item_id
     del_resp = client.delete(f"/api/v1/cart/items/{item_id}", headers=veg_peanut_headers)

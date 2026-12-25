@@ -38,7 +38,7 @@ def test_order_preview_confirmation_security_and_high_value_guardrail(client, re
     preview = preview_resp.json()
     conf_id = preview["confirmation_id"]
     assert conf_id.startswith("conf_")
-    assert preview["subtotal_inr"] == 2450.0
+    assert preview["subtotal_inr"] == 3430.0
     assert preview["total_inr"] > 2000.0
     assert preview["requires_confirmation"] is True
     assert preview["requires_high_value_reconfirmation"] is True

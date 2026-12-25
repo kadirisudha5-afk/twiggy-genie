@@ -586,5 +586,26 @@
     "license": "CC BY-SA 4.0",
     "artist": "Cabeza2000",
     "local_path": "/assets/dishes/warm-gulab-jamun.jpg"
+  },
+  {
+    "title": "File:Chikki.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chikki.jpg",
+    "license": "Public domain",
+    "artist": "User:Randhirreddy",
+    "local_path": "/assets/dishes/peanut-chikki.jpg"
+  },
+  {
+    "title": "File:Caesar Salad & Grilled Chicken (30548011308).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Caesar_Salad_%26_Grilled_Chicken_(30548011308).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+    "local_path": "/assets/dishes/grilled-chicken-bowl.jpg"
+  },
+  {
+    "title": "File:Chitranna (Lemon Rice) prepared by an indian woman.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chitranna_(Lemon_Rice)_prepared_by_an_indian_woman.jpg",
+    "license": "GFDL",
+    "artist": "Dahivada",
+    "local_path": "/assets/dishes/lemon-rice.jpg"
   }
 ]

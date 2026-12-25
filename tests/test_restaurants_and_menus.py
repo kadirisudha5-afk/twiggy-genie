@@ -53,7 +53,7 @@ def test_get_menu_r001_and_profile_filtering(client, register_and_login) -> None
     assert raw_menu.status_code == 200
     data = raw_menu.json()
     assert data["restaurant"]["id"] == "R001"
-    assert data["total_dishes"] >= 12
+    assert data["total_dishes"] == 19
     assert data["total_dishes"] == len(data["dishes"])
 
     _, _, headers = register_and_login(

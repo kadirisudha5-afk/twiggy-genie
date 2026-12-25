@@ -28,14 +28,18 @@ const FOOD_CATEGORIES = [
   { label: "Biryani", cuisine: "Biryani", img: "/assets/dishes/hyderabadi-chicken-dum-biryani.jpg" },
   { label: "South Indian", cuisine: "South Indian", img: "/assets/dishes/mysore-masala-dosa.jpg" },
   { label: "North Indian", cuisine: "North Indian", img: "/assets/dishes/paneer-butter-masala.jpg" },
-  { label: "Pizza & Pasta", cuisine: "Italian", img: "/assets/dishes/margherita-woodfired-pizza.jpg" },
-  { label: "Burgers", cuisine: "Burgers", img: "/assets/dishes/double-smash-chicken-burger.jpg" },
   { label: "Chinese", cuisine: "Chinese", img: "/assets/dishes/veg-hakka-noodles.jpg" },
-  { label: "Andhra", cuisine: "Andhra", img: "/assets/dishes/andhra-kodi-pulao.jpg" },
-  { label: "Chaat", cuisine: "Street Food", img: "/assets/dishes/pani-puri-platter.jpg" },
+  { label: "Street Food", cuisine: "Street Food", img: "/assets/dishes/pani-puri-platter.jpg" },
   { label: "Healthy", cuisine: "Healthy", img: "/assets/dishes/grilled-paneer-harvest-salad.jpg" },
-  { label: "Desserts", cuisine: "Desserts", img: "/assets/dishes/warm-gulab-jamun.jpg" },
   { label: "Seafood", cuisine: "Seafood", img: "/assets/dishes/prawn-ghee-roast.jpg" },
+  { label: "Desserts", cuisine: "Desserts", img: "/assets/dishes/warm-gulab-jamun.jpg" },
+];
+
+const AI_QUICK_PROMPTS = [
+  "Order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+  "Find the best biryani under ₹350",
+  "Get me a light jain lunch, gluten free",
+  "Show top rated restaurants in my city",
 ];
 
 export function LandingPage() {
@@ -212,7 +216,7 @@ export function LandingPage() {
                 {
                   icon: Sparkles,
                   title: "Cuisine-Matched Menus",
-                  desc: "120 curated partner kitchens across 6 cities with 1,550 unique, zero-duplicate dishes.",
+                  desc: "120 partner kitchens across 6 cities with 2,118 cleaned, zero-duplicate menu dishes.",
                 },
                 {
                   icon: Truck,
@@ -253,7 +257,7 @@ export function LandingPage() {
               </Link>
             </div>
 
-            <div className="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-11">
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
               {FOOD_CATEGORIES.map((cat) => (
                 <Link
                   key={cat.label}
@@ -325,6 +329,48 @@ export function LandingPage() {
                 <p className="text-xs text-stone-300">Powered by authenticated MCP tools</p>
               </div>
             </Link>
+          </section>
+
+          {/* AI-Powered Food Recommendation Section */}
+          <section className="rounded-3xl border border-orange-200/80 bg-gradient-to-r from-stone-900 via-stone-900 to-orange-950 p-6 text-white shadow-md sm:p-8">
+            <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+              <div className="max-w-xl space-y-2">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-600/20 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-orange-400">
+                  <Sparkles className="h-3.5 w-3.5" />
+                  Genie AI Personal Concierge
+                </span>
+                <h2 className="text-xl font-extrabold sm:text-2xl">
+                  Tell Genie what you want — over authenticated MCP tools
+                </h2>
+                <p className="text-xs leading-relaxed text-stone-300 sm:text-sm">
+                  Every AI recommendation uses real menus, live prep/travel ETAs, allergen checks,
+                  and explicit two-step order confirmation.
+                </p>
+              </div>
+
+              <div className="flex flex-wrap gap-2 lg:max-w-lg lg:justify-end">
+                {AI_QUICK_PROMPTS.map((promptText) => (
+                  <button
+                    key={promptText}
+                    type="button"
+                    onClick={async () => {
+                      if (!user) {
+                        await quickEvalLogin({
+                          diet: "veg",
+                          allergens: ["peanuts"],
+                          city: activeCity,
+                          budget: 500,
+                        });
+                      }
+                      navigate(`/chat?prompt=${encodeURIComponent(promptText)}`);
+                    }}
+                    className="rounded-full border border-white/15 bg-white/10 px-3.5 py-2 text-left text-xs font-medium text-white transition-colors hover:border-orange-400 hover:bg-orange-600"
+                  >
+                    “{promptText}”
+                  </button>
+                ))}
+              </div>
+            </div>
           </section>
 
           {/* Recently Viewed Restaurants */}

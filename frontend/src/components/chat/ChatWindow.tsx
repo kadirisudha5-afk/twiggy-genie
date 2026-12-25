@@ -1,3 +1,5 @@
+import { useEffect, useRef } from "react";
+import { useSearchParams } from "react-router-dom";
 import { useQueryClient } from "@tanstack/react-query";
 import { RotateCcw, Sparkles } from "lucide-react";
 import { useChatStore } from "../../store/chatStore";
@@ -19,6 +21,8 @@ export function ChatWindow() {
     clearMessages,
   } = useChatStore();
   const queryClient = useQueryClient();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const dispatchedPromptRef = useRef<string | null>(null);
 
   const handleSend = async (text: string) => {
     addMessage({
@@ -98,6 +102,18 @@ export function ChatWindow() {
       setSending(false);
     }
   };
+
+  useEffect(() => {
+    const promptParam = searchParams.get("prompt");
+    if (promptParam && dispatchedPromptRef.current !== promptParam && !isSending) {
+      dispatchedPromptRef.current = promptParam;
+      const next = new URLSearchParams(searchParams);
+      next.delete("prompt");
+      setSearchParams(next, { replace: true });
+      void handleSend(promptParam);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [searchParams, isSending]);
 
   return (
     <div className="flex h-[calc(100vh-10rem)] min-h-[520px] flex-col overflow-hidden rounded-2xl border border-stone-200 bg-stone-50 shadow-xs">

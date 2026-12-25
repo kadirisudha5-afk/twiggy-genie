@@ -7,6 +7,7 @@ export interface RestaurantFilterValues {
   query: string;
   minRating: string;
   maxPrice: string;
+  maxPriceBand: string;
   maxEta: string;
   vegOnly: boolean;
   nonvegOnly: boolean;
@@ -20,14 +21,11 @@ const CUISINES = [
   "Biryani",
   "South Indian",
   "North Indian",
-  "Andhra",
   "Chinese",
-  "Italian",
-  "Burgers",
-  "Healthy",
   "Street Food",
-  "Desserts",
+  "Healthy",
   "Seafood",
+  "Desserts",
 ];
 
 export function RestaurantFilters({
@@ -112,6 +110,23 @@ export function RestaurantFilters({
             onChange={(e) => update("maxPrice", e.target.value)}
             className="w-24 rounded-lg border border-stone-300 px-2.5 py-1 text-xs focus:border-orange-500 focus:outline-none"
           />
+        </div>
+
+        <div className="flex items-center gap-2">
+          <label htmlFor="priceBandSelect" className="font-medium text-stone-600">
+            Price Tier:
+          </label>
+          <select
+            id="priceBandSelect"
+            value={filters.maxPriceBand}
+            onChange={(e) => update("maxPriceBand", e.target.value)}
+            className="rounded-lg border border-stone-300 bg-white px-2.5 py-1 text-xs focus:border-orange-500 focus:outline-none"
+          >
+            <option value="">Any Tier</option>
+            <option value="1">₹ Budget</option>
+            <option value="2">₹₹ Mid-Range &amp; Below</option>
+            <option value="3">₹₹₹ Premium &amp; Below</option>
+          </select>
         </div>
 
         <div className="flex items-center gap-2">

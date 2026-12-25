@@ -1,16 +1,28 @@
-import { Clock, Flame, Plus, Star } from "lucide-react";
-import type { Dish } from "../../types/api";
+import { Clock, Flame, Minus, Plus, Star } from "lucide-react";
+import type { CartItem, Dish } from "../../types/api";
 import { Button } from "../common/Button";
 import { FoodImage } from "../common/FoodImage";
 
 interface MenuCardProps {
   dish: Dish;
+  cartItem?: CartItem;
   restaurantClosed?: boolean;
   isAdding?: boolean;
+  isUpdating?: boolean;
   onAdd: (dish: Dish) => void;
+  onUpdateQty?: (itemId: string, quantity: number) => void;
 }
 
-export function MenuCard({ dish, restaurantClosed, isAdding, onAdd }: MenuCardProps) {
+export function MenuCard({
+  dish,
+  cartItem,
+  restaurantClosed,
+  isAdding,
+  isUpdating,
+  onAdd,
+  onUpdateQty,
+}: MenuCardProps) {
+  const qty = cartItem?.quantity ?? 0;
   return (
     <div className="flex gap-4 rounded-2xl border border-stone-200 bg-white p-4 shadow-2xs transition-all hover:border-orange-200 hover:shadow-sm">
       <div className="flex min-w-0 flex-1 flex-col justify-between">
@@ -89,16 +101,40 @@ export function MenuCard({ dish, restaurantClosed, isAdding, onAdd }: MenuCardPr
             cuisine={dish.cuisine}
           />
         </div>
-        <Button
-          size="sm"
-          className="w-full"
-          disabled={restaurantClosed || !dish.is_available}
-          loading={isAdding}
-          onClick={() => onAdd(dish)}
-          icon={<Plus className="h-3.5 w-3.5" />}
-        >
-          {!dish.is_available ? "Sold Out" : restaurantClosed ? "Closed" : "Add"}
-        </Button>
+        {qty > 0 && cartItem && onUpdateQty ? (
+          <div className="flex w-full items-center justify-between rounded-lg border border-orange-500 bg-orange-50 px-1.5 py-1 text-orange-700 shadow-2xs">
+            <button
+              type="button"
+              disabled={isUpdating}
+              onClick={() => onUpdateQty(cartItem.item_id, qty - 1)}
+              aria-label={`Decrease quantity of ${dish.name}`}
+              className="rounded p-1 hover:bg-orange-100 disabled:opacity-50"
+            >
+              <Minus className="h-3.5 w-3.5" />
+            </button>
+            <span className="text-xs font-extrabold">{qty}</span>
+            <button
+              type="button"
+              disabled={isUpdating}
+              onClick={() => onUpdateQty(cartItem.item_id, qty + 1)}
+              aria-label={`Increase quantity of ${dish.name}`}
+              className="rounded p-1 hover:bg-orange-100 disabled:opacity-50"
+            >
+              <Plus className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        ) : (
+          <Button
+            size="sm"
+            className="w-full"
+            disabled={restaurantClosed || !dish.is_available}
+            loading={isAdding}
+            onClick={() => onAdd(dish)}
+            icon={<Plus className="h-3.5 w-3.5" />}
+          >
+            {!dish.is_available ? "Sold Out" : restaurantClosed ? "Closed" : "Add"}
+          </Button>
+        )}
       </div>
     </div>
   );

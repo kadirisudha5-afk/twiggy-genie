@@ -407,7 +407,55 @@ describe("Twiggy Genie Frontend Components & Chat Orchestration", () => {
     expect(screen.queryByText("Hyderabadi Chicken Dum Biryani")).not.toBeInTheDocument();
   });
 
-  it("swaps to a category-matched fallback when a FoodImage fails to load", () => {
+  it("renders MenuList inline quantity stepper when item is in cart and handles FoodImage fallback", () => {
+    const updateSpy = vi.fn();
+    const { unmount } = render(
+      <MenuList
+        dishes={[
+          {
+            id: "D0001",
+            restaurant_id: "R001",
+            name: "Mysore Masala Dosa",
+            description: "Crisp dosa with Mysore red chutney and potato masala.",
+            category: "South Indian Tiffins",
+            cuisine: "South Indian",
+            veg_type: "veg",
+            jain_friendly: false,
+            spice_level: 4,
+            allergens: [],
+            price: 343,
+            prep_minutes: 10,
+            rating: 4.1,
+            is_available: true,
+            image_url: "/assets/dishes/mysore-masala-dosa.jpg",
+            estimated_eta_minutes: 22,
+          },
+        ]}
+        cartItemsByDishId={{
+          D0001: {
+            item_id: "ci_1",
+            dish_id: "D0001",
+            dish_name: "Mysore Masala Dosa",
+            veg_type: "veg",
+            jain_friendly: false,
+            allergens: [],
+            quantity: 2,
+            unit_price: 343,
+            line_total: 686,
+            prep_minutes: 10,
+            is_available: true,
+            dish_image_url: "/assets/dishes/mysore-masala-dosa.jpg",
+          },
+        }}
+        onAdd={vi.fn()}
+        onUpdateQty={updateSpy}
+      />
+    );
+    expect(screen.getByText("2")).toBeInTheDocument();
+    fireEvent.click(screen.getByLabelText(/Increase quantity of Mysore Masala Dosa/i));
+    expect(updateSpy).toHaveBeenCalledWith("ci_1", 3);
+    unmount();
+
     render(
       <FoodImage
         src="/assets/dishes/nonexistent-photo.jpg"

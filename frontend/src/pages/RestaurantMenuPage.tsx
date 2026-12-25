@@ -22,7 +22,11 @@ export function RestaurantMenuPage() {
   const user = useAuthStore((s) => s.user);
   const showToast = useCartUiStore((s) => s.showToast);
   const navigate = useNavigate();
-  const { addItem } = useCart();
+  const { cart, addItem, updateItem, isUpdating } = useCart();
+
+  const cartItemsByDishId = Object.fromEntries(
+    (cart?.items || []).map((item) => [item.dish_id, item])
+  );
 
   const [dishQuery, setDishQuery] = useState("");
   const [maxPrice, setMaxPrice] = useState("");
@@ -212,9 +216,12 @@ export function RestaurantMenuPage() {
 
             <MenuList
               dishes={menuQuery.data.dishes}
+              cartItemsByDishId={cartItemsByDishId}
               restaurantClosed={!menuQuery.data.restaurant.is_open}
               addingDishId={addingDishId}
+              isUpdating={isUpdating}
               onAdd={(d) => void handleAdd(d, false)}
+              onUpdateQty={(itemId, qty) => void updateItem({ itemId, quantity: qty })}
             />
           </>
         )}
