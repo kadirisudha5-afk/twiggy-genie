@@ -1,0 +1,669 @@
+{
+  "dishes_by_name": {
+    "Aloo Paratha": "/assets/dishes_webp/north-indian/aloo-paratha.webp",
+    "Aloo Paratha (Regular)": "/assets/dishes_webp/north-indian/aloo-paratha-regular.webp",
+    "Aloo Paratha (Large)": "/assets/dishes_webp/north-indian/aloo-paratha-large.webp",
+    "Aloo Paratha (Combo)": "/assets/dishes_webp/north-indian/aloo-paratha-combo.webp",
+    "Aloo Paratha (Special)": "/assets/dishes_webp/north-indian/aloo-paratha-special.webp",
+    "Bhel Puri": "/assets/dishes_webp/street-food/bhel-puri.webp",
+    "Bhel Puri (Combo)": "/assets/dishes_webp/street-food/bhel-puri-combo.webp",
+    "Bhel Puri (Large)": "/assets/dishes_webp/street-food/bhel-puri-large.webp",
+    "Bhel Puri (Special)": "/assets/dishes_webp/street-food/bhel-puri-special.webp",
+    "Bhel Puri (Regular)": "/assets/dishes_webp/street-food/bhel-puri-regular.webp",
+    "Butter Chicken (Special)": "/assets/dishes_webp/north-indian/butter-chicken-special.webp",
+    "Butter Chicken (Combo)": "/assets/dishes_webp/north-indian/butter-chicken-combo.webp",
+    "Butter Chicken (Regular)": "/assets/dishes_webp/north-indian/butter-chicken-regular.webp",
+    "Butter Chicken (Large)": "/assets/dishes_webp/north-indian/butter-chicken-large.webp",
+    "Butter Chicken": "/assets/dishes_webp/north-indian/butter-chicken.webp",
+    "Chettinad Chicken": "/assets/dishes_webp/south-indian/chettinad-chicken.webp",
+    "Chettinad Chicken (Special)": "/assets/dishes_webp/south-indian/chettinad-chicken-special.webp",
+    "Chettinad Chicken (Large)": "/assets/dishes_webp/south-indian/chettinad-chicken-large.webp",
+    "Chettinad Chicken (Regular)": "/assets/dishes_webp/south-indian/chettinad-chicken-regular.webp",
+    "Chettinad Chicken (Combo)": "/assets/dishes_webp/south-indian/chettinad-chicken-combo.webp",
+    "Chilli Paneer": "/assets/dishes_webp/chinese/chilli-paneer.webp",
+    "Chilli Paneer (Combo)": "/assets/dishes_webp/chinese/chilli-paneer-combo.webp",
+    "Chilli Paneer (Regular)": "/assets/dishes_webp/chinese/chilli-paneer-regular.webp",
+    "Chilli Paneer (Large)": "/assets/dishes_webp/chinese/chilli-paneer-large.webp",
+    "Chilli Paneer (Special)": "/assets/dishes_webp/chinese/chilli-paneer-special.webp",
+    "Chicken Kathi Roll (Large)": "/assets/dishes_webp/street-food/chicken-kathi-roll-large.webp",
+    "Chicken Kathi Roll": "/assets/dishes_webp/street-food/chicken-kathi-roll-large.webp",
+    "Chicken Kathi Roll (Combo)": "/assets/dishes_webp/street-food/chicken-kathi-roll-large.webp",
+    "Chicken Kathi Roll (Regular)": "/assets/dishes_webp/street-food/chicken-kathi-roll-large.webp",
+    "Chicken Kathi Roll (Special)": "/assets/dishes_webp/street-food/chicken-kathi-roll-large.webp",
+    "Chole Bhature": "/assets/dishes_webp/north-indian/chole-bhature.webp",
+    "Chole Bhature (Regular)": "/assets/dishes_webp/north-indian/chole-bhature-regular.webp",
+    "Chole Bhature (Combo)": "/assets/dishes_webp/north-indian/chole-bhature-combo.webp",
+    "Chole Bhature (Special)": "/assets/dishes_webp/north-indian/chole-bhature-special.webp",
+    "Chole Bhature (Large)": "/assets/dishes_webp/north-indian/chole-bhature-large.webp",
+    "Crab Masala": "/assets/dishes_webp/seafood/crab-masala.webp",
+    "Crab Masala (Regular)": "/assets/dishes_webp/seafood/crab-masala-regular.webp",
+    "Crab Masala (Special)": "/assets/dishes_webp/seafood/crab-masala-special.webp",
+    "Crab Masala (Combo)": "/assets/dishes_webp/seafood/crab-masala-combo.webp",
+    "Crab Masala (Large)": "/assets/dishes_webp/seafood/crab-masala-large.webp",
+    "Chocolate Brownie (Regular)": "/assets/dishes_webp/desserts/chocolate-brownie-regular.webp",
+    "Chocolate Brownie (Combo)": "/assets/dishes_webp/desserts/chocolate-brownie-combo.webp",
+    "Chocolate Brownie (Special)": "/assets/dishes_webp/desserts/chocolate-brownie-special.webp",
+    "Chocolate Brownie (Large)": "/assets/dishes_webp/desserts/chocolate-brownie-large.webp",
+    "Chocolate Brownie": "/assets/dishes_webp/desserts/chocolate-brownie.webp",
+    "Dal Makhani": "/assets/dishes_webp/north-indian/dal-makhani.webp",
+    "Dal Makhani (Special)": "/assets/dishes_webp/north-indian/dal-makhani-special.webp",
+    "Dal Makhani (Regular)": "/assets/dishes_webp/north-indian/dal-makhani-regular.webp",
+    "Dal Makhani (Combo)": "/assets/dishes_webp/north-indian/dal-makhani-combo.webp",
+    "Dal Makhani (Large)": "/assets/dishes_webp/north-indian/dal-makhani-large.webp",
+    "Egg Biryani": "/assets/dishes_webp/biryani/egg-biryani.webp",
+    "Egg Biryani (Regular)": "/assets/dishes_webp/biryani/egg-biryani-regular.webp",
+    "Egg Biryani (Special)": "/assets/dishes_webp/biryani/egg-biryani-special.webp",
+    "Egg Biryani (Combo)": "/assets/dishes_webp/biryani/egg-biryani-combo.webp",
+    "Egg Biryani (Large)": "/assets/dishes_webp/biryani/egg-biryani-large.webp",
+    "Egg Fried Rice": "/assets/dishes_webp/chinese/egg-fried-rice.webp",
+    "Egg Fried Rice (Special)": "/assets/dishes_webp/chinese/egg-fried-rice-special.webp",
+    "Egg Fried Rice (Large)": "/assets/dishes_webp/chinese/egg-fried-rice-large.webp",
+    "Egg Fried Rice (Combo)": "/assets/dishes_webp/chinese/egg-fried-rice-combo.webp",
+    "Egg Fried Rice (Regular)": "/assets/dishes_webp/chinese/egg-fried-rice-regular.webp",
+    "Dabeli": "/assets/dishes_webp/street-food/dabeli.webp",
+    "Dabeli (Large)": "/assets/dishes_webp/street-food/dabeli-large.webp",
+    "Dabeli (Special)": "/assets/dishes_webp/street-food/dabeli-special.webp",
+    "Dabeli (Regular)": "/assets/dishes_webp/street-food/dabeli-regular.webp",
+    "Dabeli (Combo)": "/assets/dishes_webp/street-food/dabeli-combo.webp",
+    "Fish Fry": "/assets/dishes_webp/seafood/fish-fry.webp",
+    "Fish Fry (Large)": "/assets/dishes_webp/seafood/fish-fry-large.webp",
+    "Fish Fry (Combo)": "/assets/dishes_webp/seafood/fish-fry-combo.webp",
+    "Fish Fry (Special)": "/assets/dishes_webp/seafood/fish-fry-special.webp",
+    "Fish Fry (Regular)": "/assets/dishes_webp/seafood/fish-fry-regular.webp",
+    "Fruit Custard": "/assets/dishes_webp/desserts/fruit-custard.webp",
+    "Fruit Custard (Regular)": "/assets/dishes_webp/desserts/fruit-custard-combo.webp",
+    "Fruit Custard (Special)": "/assets/dishes_webp/desserts/fruit-custard-special.webp",
+    "Fruit Custard (Combo)": "/assets/dishes_webp/desserts/fruit-custard-combo.webp",
+    "Fruit Custard (Large)": "/assets/dishes_webp/desserts/fruit-custard.webp",
+    "Gulab Jamun (Regular)": "/assets/dishes_webp/desserts/gulab-jamun-regular.webp",
+    "Gulab Jamun (Large)": "/assets/dishes_webp/desserts/gulab-jamun-large.webp",
+    "Gulab Jamun (Combo)": "/assets/dishes_webp/desserts/gulab-jamun-combo.webp",
+    "Gulab Jamun": "/assets/dishes_webp/desserts/gulab-jamun.webp",
+    "Gulab Jamun (Special)": "/assets/dishes_webp/desserts/gulab-jamun-special.webp",
+    "Grilled Chicken Bowl (Combo)": "/assets/dishes_webp/healthy/grilled-chicken-bowl-combo.webp",
+    "Grilled Chicken Bowl (Regular)": "/assets/dishes_webp/healthy/grilled-chicken-bowl-regular.webp",
+    "Grilled Chicken Bowl (Special)": "/assets/dishes_webp/healthy/grilled-chicken-bowl-regular.webp",
+    "Grilled Chicken Bowl (Large)": "/assets/dishes_webp/healthy/grilled-chicken-bowl-combo.webp",
+    "Grilled Chicken Bowl": "/assets/dishes_webp/healthy/grilled-chicken-bowl-regular.webp",
+    "Idli Sambar": "/assets/dishes_webp/south-indian/idli-sambar.webp",
+    "Idli Sambar (Combo)": "/assets/dishes_webp/south-indian/idli-sambar-combo.webp",
+    "Idli Sambar (Regular)": "/assets/dishes_webp/south-indian/idli-sambar-regular.webp",
+    "Idli Sambar (Special)": "/assets/dishes_webp/south-indian/idli-sambar-special.webp",
+    "Idli Sambar (Large)": "/assets/dishes_webp/south-indian/idli-sambar-large.webp",
+    "Jeera Rice": "/assets/dishes_webp/north-indian/jeera-rice.webp",
+    "Jeera Rice (Combo)": "/assets/dishes_webp/north-indian/jeera-rice.webp",
+    "Jeera Rice (Large)": "/assets/dishes_webp/north-indian/jeera-rice.webp",
+    "Jeera Rice (Special)": "/assets/dishes_webp/north-indian/jeera-rice.webp",
+    "Jeera Rice (Regular)": "/assets/dishes_webp/north-indian/jeera-rice.webp",
+    "Hyderabadi Chicken Biryani (Combo)": "/assets/dishes_webp/biryani/hyderabadi-chicken-biryani-combo.webp",
+    "Hyderabadi Chicken Biryani (Large)": "/assets/dishes_webp/biryani/hyderabadi-chicken-biryani-combo.webp",
+    "Hyderabadi Chicken Biryani": "/assets/dishes_webp/biryani/hyderabadi-chicken-biryani.webp",
+    "Hyderabadi Chicken Biryani (Regular)": "/assets/dishes_webp/biryani/hyderabadi-chicken-biryani-regular.webp",
+    "Hyderabadi Chicken Biryani (Special)": "/assets/dishes_webp/biryani/hyderabadi-chicken-biryani-special.webp",
+    "Kung Pao Chicken": "/assets/dishes_webp/chinese/kung-pao-chicken.webp",
+    "Kung Pao Chicken (Combo)": "/assets/dishes_webp/chinese/kung-pao-chicken-combo.webp",
+    "Kung Pao Chicken (Large)": "/assets/dishes_webp/chinese/kung-pao-chicken-large.webp",
+    "Kung Pao Chicken (Special)": "/assets/dishes_webp/chinese/kung-pao-chicken-special.webp",
+    "Kung Pao Chicken (Regular)": "/assets/dishes_webp/chinese/kung-pao-chicken-regular.webp",
+    "Lemon Rice (Regular)": "/assets/dishes_webp/south-indian/lemon-rice-regular.webp",
+    "Lemon Rice (Special)": "/assets/dishes_webp/south-indian/lemon-rice-regular.webp",
+    "Lemon Rice (Combo)": "/assets/dishes_webp/south-indian/lemon-rice-regular.webp",
+    "Lemon Rice": "/assets/dishes_webp/south-indian/lemon-rice-regular.webp",
+    "Lemon Rice (Large)": "/assets/dishes_webp/south-indian/lemon-rice-regular.webp",
+    "Kadai Paneer (Combo)": "/assets/dishes_webp/north-indian/kadai-paneer-combo.webp",
+    "Kadai Paneer (Regular)": "/assets/dishes_webp/north-indian/kadai-paneer-combo.webp",
+    "Kadai Paneer": "/assets/dishes_webp/north-indian/butter-chicken-combo.webp",
+    "Kadai Paneer (Special)": "/assets/dishes_webp/north-indian/kadai-paneer-special.webp",
+    "Kadai Paneer (Large)": "/assets/dishes_webp/north-indian/kadai-paneer-large.webp",
+    "Medu Vada": "/assets/dishes_webp/south-indian/medu-vada.webp",
+    "Medu Vada (Regular)": "/assets/dishes_webp/south-indian/medu-vada-regular.webp",
+    "Medu Vada (Large)": "/assets/dishes_webp/south-indian/medu-vada-large.webp",
+    "Medu Vada (Combo)": "/assets/dishes_webp/south-indian/medu-vada-combo.webp",
+    "Medu Vada (Special)": "/assets/dishes_webp/south-indian/medu-vada-special.webp",
+    "Millet Khichdi": "/assets/dishes_webp/healthy/millet-khichdi-special.webp",
+    "Millet Khichdi (Special)": "/assets/dishes_webp/healthy/millet-khichdi-special.webp",
+    "Millet Khichdi (Regular)": "/assets/dishes_webp/healthy/millet-khichdi-special.webp",
+    "Millet Khichdi (Large)": "/assets/dishes_webp/healthy/millet-khichdi-special.webp",
+    "Millet Khichdi (Combo)": "/assets/dishes_webp/healthy/millet-khichdi-special.webp",
+    "Masala Dosa (Regular)": "/assets/dishes_webp/south-indian/masala-dosa-regular.webp",
+    "Masala Dosa (Combo)": "/assets/dishes_webp/south-indian/masala-dosa-combo.webp",
+    "Masala Dosa (Special)": "/assets/dishes_webp/south-indian/masala-dosa-special.webp",
+    "Masala Dosa (Large)": "/assets/dishes_webp/south-indian/masala-dosa-large.webp",
+    "Masala Dosa": "/assets/dishes_webp/south-indian/masala-dosa.webp",
+    "Mutton Biryani (Large)": "/assets/dishes_webp/biryani/mutton-biryani-large.webp",
+    "Mutton Biryani (Combo)": "/assets/dishes_webp/biryani/mutton-biryani-combo.webp",
+    "Mutton Biryani (Special)": "/assets/dishes_webp/biryani/mutton-biryani-special.webp",
+    "Mutton Biryani (Regular)": "/assets/dishes_webp/biryani/mutton-biryani-regular.webp",
+    "Mutton Biryani": "/assets/dishes_webp/biryani/mutton-biryani.webp",
+    "Mysore Masala Dosa": "/assets/dishes_webp/south-indian/mysore-masala-dosa.webp",
+    "Mysore Masala Dosa (Special)": "/assets/dishes_webp/south-indian/mysore-masala-dosa-special.webp",
+    "Mysore Masala Dosa (Large)": "/assets/dishes_webp/south-indian/mysore-masala-dosa.webp",
+    "Mysore Masala Dosa (Regular)": "/assets/dishes_webp/south-indian/mysore-masala-dosa-special.webp",
+    "Mysore Masala Dosa (Combo)": "/assets/dishes_webp/south-indian/mysore-masala-dosa.webp",
+    "Paneer Butter Masala (Combo)": "/assets/dishes_webp/north-indian/paneer-butter-masala-combo.webp",
+    "Paneer Butter Masala (Special)": "/assets/dishes_webp/north-indian/paneer-butter-masala-special.webp",
+    "Paneer Butter Masala": "/assets/dishes_webp/north-indian/paneer-butter-masala.webp",
+    "Paneer Butter Masala (Large)": "/assets/dishes_webp/north-indian/paneer-butter-masala-large.webp",
+    "Paneer Butter Masala (Regular)": "/assets/dishes_webp/north-indian/paneer-butter-masala-regular.webp",
+    "Paneer Tikka Salad": "/assets/dishes_webp/healthy/paneer-tikka-salad.webp",
+    "Paneer Tikka Salad (Large)": "/assets/dishes_webp/healthy/paneer-tikka-salad-large.webp",
+    "Paneer Tikka Salad (Regular)": "/assets/dishes_webp/healthy/paneer-tikka-salad-regular.webp",
+    "Paneer Tikka Salad (Special)": "/assets/dishes_webp/healthy/paneer-tikka-salad-large.webp",
+    "Paneer Tikka Salad (Combo)": "/assets/dishes_webp/healthy/paneer-tikka-salad.webp",
+    "Paneer Biryani": "/assets/dishes_webp/biryani/paneer-biryani-special.webp",
+    "Paneer Biryani (Special)": "/assets/dishes_webp/biryani/paneer-biryani-special.webp",
+    "Paneer Biryani (Combo)": "/assets/dishes_webp/biryani/paneer-biryani-combo.webp",
+    "Paneer Biryani (Large)": "/assets/dishes_webp/biryani/paneer-biryani-large.webp",
+    "Paneer Biryani (Regular)": "/assets/dishes_webp/biryani/paneer-biryani-regular.webp",
+    "Pav Bhaji": "/assets/dishes_webp/street-food/pav-bhaji.webp",
+    "Pav Bhaji (Combo)": "/assets/dishes_webp/street-food/pav-bhaji-combo.webp",
+    "Pav Bhaji (Regular)": "/assets/dishes_webp/street-food/pav-bhaji-regular.webp",
+    "Pav Bhaji (Special)": "/assets/dishes_webp/street-food/pav-bhaji-special.webp",
+    "Pav Bhaji (Large)": "/assets/dishes_webp/street-food/pav-bhaji-large.webp",
+    "Pani Puri": "/assets/dishes_webp/street-food/pani-puri.webp",
+    "Pani Puri (Large)": "/assets/dishes_webp/street-food/pani-puri.webp",
+    "Pani Puri (Regular)": "/assets/dishes_webp/street-food/pani-puri.webp",
+    "Pani Puri (Combo)": "/assets/dishes_webp/street-food/pani-puri.webp",
+    "Pani Puri (Special)": "/assets/dishes_webp/street-food/pani-puri.webp",
+    "Prawn Curry (Regular)": "/assets/dishes_webp/seafood/prawn-curry-regular.webp",
+    "Prawn Curry (Large)": "/assets/dishes_webp/seafood/prawn-curry-large.webp",
+    "Prawn Curry (Special)": "/assets/dishes_webp/seafood/prawn-curry-special.webp",
+    "Prawn Curry": "/assets/dishes_webp/seafood/prawn-curry-regular.webp",
+    "Prawn Curry (Combo)": "/assets/dishes_webp/seafood/prawn-curry-combo.webp",
+    "Peanut Chikki (Regular)": "/assets/dishes_webp/desserts/peanut-chikki-regular.webp",
+    "Peanut Chikki (Large)": "/assets/dishes_webp/desserts/peanut-chikki-large.webp",
+    "Peanut Chikki (Combo)": "/assets/dishes_webp/desserts/peanut-chikki-combo.webp",
+    "Peanut Chikki": "/assets/dishes_webp/desserts/peanut-chikki.webp",
+    "Peanut Chikki (Special)": "/assets/dishes_webp/desserts/peanut-chikki-special.webp",
+    "Rasmalai": "/assets/dishes_webp/desserts/rasmalai.webp",
+    "Rasmalai (Combo)": "/assets/dishes_webp/desserts/rasmalai.webp",
+    "Rasmalai (Large)": "/assets/dishes_webp/desserts/rasmalai.webp",
+    "Rasmalai (Regular)": "/assets/dishes_webp/desserts/rasmalai.webp",
+    "Rasmalai (Special)": "/assets/dishes_webp/desserts/rasmalai.webp",
+    "Rogan Josh": "/assets/dishes_webp/north-indian/rogan-josh.webp",
+    "Rogan Josh (Special)": "/assets/dishes_webp/north-indian/rogan-josh-special.webp",
+    "Rogan Josh (Regular)": "/assets/dishes_webp/north-indian/rogan-josh-regular.webp",
+    "Rogan Josh (Large)": "/assets/dishes_webp/north-indian/rogan-josh-large.webp",
+    "Rogan Josh (Combo)": "/assets/dishes_webp/north-indian/rogan-josh-combo.webp",
+    "Schezwan Fried Rice": "/assets/dishes_webp/chinese/schezwan-fried-rice.webp",
+    "Schezwan Fried Rice (Regular)": "/assets/dishes_webp/chinese/schezwan-fried-rice-regular.webp",
+    "Schezwan Fried Rice (Combo)": "/assets/dishes_webp/chinese/schezwan-fried-rice-combo.webp",
+    "Schezwan Fried Rice (Large)": "/assets/dishes_webp/chinese/schezwan-fried-rice-large.webp",
+    "Schezwan Fried Rice (Special)": "/assets/dishes_webp/chinese/schezwan-fried-rice-special.webp",
+    "Sprouts Chaat": "/assets/dishes_webp/healthy/sprouts-chaat.webp",
+    "Sprouts Chaat (Combo)": "/assets/dishes_webp/healthy/sprouts-chaat.webp",
+    "Sprouts Chaat (Special)": "/assets/dishes_webp/healthy/sprouts-chaat.webp",
+    "Sprouts Chaat (Large)": "/assets/dishes_webp/healthy/sprouts-chaat.webp",
+    "Sprouts Chaat (Regular)": "/assets/dishes_webp/healthy/sprouts-chaat.webp",
+    "Vada Pav": "/assets/dishes_webp/street-food/vada-pav.webp",
+    "Vada Pav (Regular)": "/assets/dishes_webp/street-food/vada-pav-regular.webp",
+    "Vada Pav (Special)": "/assets/dishes_webp/street-food/vada-pav-special.webp",
+    "Vada Pav (Large)": "/assets/dishes_webp/street-food/vada-pav-large.webp",
+    "Vada Pav (Combo)": "/assets/dishes_webp/street-food/vada-pav-combo.webp",
+    "Veg Dum Biryani": "/assets/dishes_webp/biryani/veg-dum-biryani.webp",
+    "Veg Dum Biryani (Special)": "/assets/dishes_webp/biryani/veg-dum-biryani-special.webp",
+    "Veg Dum Biryani (Large)": "/assets/dishes_webp/biryani/veg-dum-biryani-large.webp",
+    "Veg Dum Biryani (Regular)": "/assets/dishes_webp/biryani/veg-dum-biryani-regular.webp",
+    "Veg Dum Biryani (Combo)": "/assets/dishes_webp/biryani/veg-dum-biryani-combo.webp",
+    "Rava Upma": "/assets/dishes_webp/south-indian/rava-upma.webp",
+    "Rava Upma (Regular)": "/assets/dishes_webp/south-indian/rava-upma-regular.webp",
+    "Rava Upma (Large)": "/assets/dishes_webp/south-indian/rava-upma-large.webp",
+    "Rava Upma (Combo)": "/assets/dishes_webp/south-indian/rava-upma-combo.webp",
+    "Rava Upma (Special)": "/assets/dishes_webp/south-indian/rava-upma-special.webp",
+    "Veg Manchurian": "/assets/dishes_webp/chinese/veg-manchurian.webp",
+    "Veg Manchurian (Regular)": "/assets/dishes_webp/chinese/veg-manchurian-regular.webp",
+    "Veg Manchurian (Special)": "/assets/dishes_webp/chinese/veg-manchurian-special.webp",
+    "Veg Manchurian (Combo)": "/assets/dishes_webp/chinese/veg-manchurian-combo.webp",
+    "Veg Manchurian (Large)": "/assets/dishes_webp/chinese/veg-manchurian-large.webp",
+    "Veg Hakka Noodles (Combo)": "/assets/dishes_webp/chinese/veg-hakka-noodles-combo.webp",
+    "Veg Hakka Noodles (Large)": "/assets/dishes_webp/chinese/veg-hakka-noodles-combo.webp",
+    "Veg Hakka Noodles (Regular)": "/assets/dishes_webp/chinese/veg-hakka-noodles-regular.webp",
+    "Veg Hakka Noodles": "/assets/dishes_webp/chinese/veg-hakka-noodles.webp",
+    "Veg Hakka Noodles (Special)": "/assets/dishes_webp/chinese/veg-hakka-noodles-special.webp",
+    "Veg Thali (Coastal)": "/assets/dishes_webp/seafood/veg-thali-coastal.webp",
+    "Veg Thali (Coastal) (Special)": "/assets/dishes_webp/seafood/veg-thali-coastal-special.webp",
+    "Veg Thali (Coastal) (Large)": "/assets/dishes_webp/seafood/veg-thali-coastal-large.webp",
+    "Veg Thali (Coastal) (Regular)": "/assets/dishes_webp/seafood/veg-thali-coastal-regular.webp",
+    "Veg Thali (Coastal) (Combo)": "/assets/dishes_webp/seafood/veg-thali-coastal-combo.webp",
+    "Quinoa Salad": "/assets/dishes_webp/healthy/quinoa-salad.webp",
+    "Quinoa Salad (Regular)": "/assets/dishes_webp/healthy/quinoa-salad-regular.webp",
+    "Quinoa Salad (Large)": "/assets/dishes_webp/healthy/quinoa-salad-large.webp",
+    "Quinoa Salad (Combo)": "/assets/dishes_webp/healthy/quinoa-salad-combo.webp",
+    "Quinoa Salad (Special)": "/assets/dishes_webp/healthy/quinoa-salad-special.webp"
+  },
+  "restaurants_by_cuisine": {
+    "Biryani": [
+      "/assets/restaurants_webp/biryani-1.webp",
+      "/assets/restaurants_webp/biryani-2.webp",
+      "/assets/restaurants_webp/biryani-3.webp",
+      "/assets/restaurants_webp/biryani-4.webp",
+      "/assets/restaurants_webp/biryani-5.webp",
+      "/assets/restaurants_webp/biryani-6.webp"
+    ],
+    "Chinese": [
+      "/assets/restaurants_webp/chinese-1.webp",
+      "/assets/restaurants_webp/chinese-2.webp",
+      "/assets/restaurants_webp/chinese-3.webp",
+      "/assets/restaurants_webp/chinese-4.webp",
+      "/assets/restaurants_webp/chinese-5.webp",
+      "/assets/restaurants_webp/chinese-6.webp"
+    ],
+    "Desserts": [
+      "/assets/restaurants_webp/desserts-1.webp",
+      "/assets/restaurants_webp/desserts-2.webp",
+      "/assets/restaurants_webp/desserts-3.webp",
+      "/assets/restaurants_webp/desserts-4.webp"
+    ],
+    "Healthy": [
+      "/assets/restaurants_webp/healthy-1.webp",
+      "/assets/restaurants_webp/healthy-2.webp",
+      "/assets/restaurants_webp/healthy-3.webp",
+      "/assets/restaurants_webp/healthy-4.webp",
+      "/assets/restaurants_webp/healthy-5.webp"
+    ],
+    "North Indian": [
+      "/assets/restaurants_webp/north-indian-1.webp",
+      "/assets/restaurants_webp/north-indian-2.webp",
+      "/assets/restaurants_webp/north-indian-3.webp",
+      "/assets/restaurants_webp/north-indian-4.webp",
+      "/assets/restaurants_webp/north-indian-5.webp",
+      "/assets/restaurants_webp/north-indian-6.webp"
+    ],
+    "Seafood": [
+      "/assets/restaurants_webp/seafood-1.webp",
+      "/assets/restaurants_webp/seafood-2.webp",
+      "/assets/restaurants_webp/seafood-3.webp",
+      "/assets/restaurants_webp/seafood-4.webp",
+      "/assets/restaurants_webp/seafood-5.webp"
+    ],
+    "South Indian": [
+      "/assets/restaurants_webp/south-indian-1.webp",
+      "/assets/restaurants_webp/south-indian-2.webp",
+      "/assets/restaurants_webp/south-indian-3.webp",
+      "/assets/restaurants_webp/south-indian-4.webp",
+      "/assets/restaurants_webp/south-indian-5.webp",
+      "/assets/restaurants_webp/south-indian-6.webp"
+    ],
+    "Street Food": [
+      "/assets/restaurants_webp/street-food-1.webp",
+      "/assets/restaurants_webp/street-food-2.webp",
+      "/assets/restaurants_webp/street-food-3.webp",
+      "/assets/restaurants_webp/street-food-4.webp",
+      "/assets/restaurants_webp/street-food-5.webp",
+      "/assets/restaurants_webp/street-food-6.webp"
+    ]
+  },
+  "credits": [
+    {
+      "title": "File:2019-11-05 09 07 08 A chocolate fudge brownie with chocolate chips, slice of blueberry pastry, banana nut muffin and two chocolate chip cookies in the Dulles section of Sterling, Loudoun County, Virginia.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2019-11-05_09_07_08_A_chocolate_fudge_brownie_with_chocolate_chips%2C_slice_of_blueberry_pastry%2C_banana_nut_muffin_and_two_chocolate_chip_cookies_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/desserts/chocolate-brownie.webp"
+    },
+    {
+      "title": "File:Kutchi Dabeli.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kutchi_Dabeli.jpg/960px-Kutchi_Dabeli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/street-food/dabeli-large.webp"
+    },
+    {
+      "title": "File:Kutchi dabeli pav (36522725300).jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kutchi_dabeli_pav_%2836522725300%29.jpg/960px-Kutchi_dabeli_pav_%2836522725300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/street-food/dabeli-special.webp"
+    },
+    {
+      "title": "File:Dabeli HomeMade Mumbai.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Dabeli_HomeMade_Mumbai.jpg/960px-Dabeli_HomeMade_Mumbai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/street-food/dabeli-regular.webp"
+    },
+    {
+      "title": "File:Dabeli Stuffing (Indian snack).jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Dabeli_Stuffing_%28Indian_snack%29.jpg/960px-Dabeli_Stuffing_%28Indian_snack%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/street-food/dabeli-combo.webp"
+    },
+    {
+      "title": "File:Bangda fish masala fry.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Bangda_fish_masala_fry.jpg/960px-Bangda_fish_masala_fry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/seafood/fish-fry-special.webp"
+    },
+    {
+      "title": "File:Bolenjir Rava Fry (Semolina-Coated Crispy Silverbelly Fish Fry).jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bolenjir_Rava_Fry_%28Semolina-Coated_Crispy_Silverbelly_Fish_Fry%29.jpg/960px-Bolenjir_Rava_Fry_%28Semolina-Coated_Crispy_Silverbelly_Fish_Fry%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/seafood/fish-fry-regular.webp"
+    },
+    {
+      "title": "File:Aunt Jemima Pancake Flour, 1935.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Aunt_Jemima_Pancake_Flour%2C_1935.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "path": "/assets/dishes_webp/desserts/fruit-custard-combo.webp"
+    },
+    {
+      "title": "File:Boiled Egg and Veggie Ribbon Salad.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Boiled_Egg_and_Veggie_Ribbon_Salad.jpg/960px-Boiled_Egg_and_Veggie_Ribbon_Salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/healthy/grilled-chicken-bowl-special.webp"
+    },
+    {
+      "title": "File:Chicken Dum Biryani 03.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chicken_Dum_Biryani_03.jpg/960px-Chicken_Dum_Biryani_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/biryani/hyderabadi-chicken-biryani.webp"
+    },
+    {
+      "title": "File:Chicken Dum Biryani from Hyderabadi Zaiqa.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Chicken_Dum_Biryani_from_Hyderabadi_Zaiqa.jpg/960px-Chicken_Dum_Biryani_from_Hyderabadi_Zaiqa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/biryani/hyderabadi-chicken-biryani-regular.webp"
+    },
+    {
+      "title": "File:Dum Biryani chicken.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Dum_Biryani_chicken.jpg/960px-Dum_Biryani_chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/biryani/hyderabadi-chicken-biryani-special.webp"
+    },
+    {
+      "title": "File:Butter Naan with three different Indian curry.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Butter_Naan_with_three_different_Indian_curry.jpg/960px-Butter_Naan_with_three_different_Indian_curry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/north-indian/kadai-paneer.webp"
+    },
+    {
+      "title": "File:Kadai Paneer-Delhi-12.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Kadai_Paneer-Delhi-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "path": "/assets/dishes_webp/north-indian/kadai-paneer-special.webp"
+    },
+    {
+      "title": "File:Kadai Paneer With Gravy.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Kadai_Paneer_With_Gravy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "path": "/assets/dishes_webp/north-indian/kadai-paneer-large.webp"
+    },
+    {
+      "title": "File:Mangalorean Wedding Feast Platter (Kori Sukka, Neer Dosa, Biryani, and Kori Rotti).jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mangalorean_Wedding_Feast_Platter_%28Kori_Sukka%2C_Neer_Dosa%2C_Biryani%2C_and_Kori_Rotti%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "path": "/assets/dishes_webp/south-indian/masala-dosa-combo.webp"
+    },
+    {
+      "title": "File:South Indian crispy masala dosa on a banana leaf with sambar on a steel plate in Hyderabad, India.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/South_Indian_crispy_masala_dosa_on_a_banana_leaf_with_sambar_on_a_steel_plate_in_Hyderabad%2C_India.jpg/960px-South_Indian_crispy_masala_dosa_on_a_banana_leaf_with_sambar_on_a_steel_plate_in_Hyderabad%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/south-indian/masala-dosa-special.webp"
+    },
+    {
+      "title": "File:South Indian crispy masala dosa with sambar and coconut chutney on a steel plate in Hyderabad, India.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/South_Indian_crispy_masala_dosa_with_sambar_and_coconut_chutney_on_a_steel_plate_in_Hyderabad%2C_India.jpg/960px-South_Indian_crispy_masala_dosa_with_sambar_and_coconut_chutney_on_a_steel_plate_in_Hyderabad%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/south-indian/masala-dosa-large.webp"
+    },
+    {
+      "title": "File:South Indian masala dosa on a banana leaf with chutneys and sambar in Hyderabad, India.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/South_Indian_masala_dosa_on_a_banana_leaf_with_chutneys_and_sambar_in_Hyderabad%2C_India.jpg/960px-South_Indian_masala_dosa_on_a_banana_leaf_with_chutneys_and_sambar_in_Hyderabad%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/south-indian/masala-dosa.webp"
+    },
+    {
+      "title": "File:Lucknowi Mutton Matka Dum Biriyani.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lucknowi_Mutton_Matka_Dum_Biriyani.jpg/960px-Lucknowi_Mutton_Matka_Dum_Biriyani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/biryani/mutton-biryani-combo.webp"
+    },
+    {
+      "title": "File:Mutton Dum Biryani.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mutton_Dum_Biryani.jpg/960px-Mutton_Dum_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/biryani/mutton-biryani-special.webp"
+    },
+    {
+      "title": "File:Mutton Dum Biryani layering.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mutton_Dum_Biryani_layering.jpg/960px-Mutton_Dum_Biryani_layering.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/biryani/mutton-biryani-regular.webp"
+    },
+    {
+      "title": "File:Mutton Dum biryani.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Mutton_Dum_biryani.jpg/960px-Mutton_Dum_biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/biryani/mutton-biryani.webp"
+    },
+    {
+      "title": "File:\"Butter\" Masala Dosai (1602609238).jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/%22Butter%22_Masala_Dosai_%281602609238%29.jpg/960px-%22Butter%22_Masala_Dosai_%281602609238%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/south-indian/mysore-masala-dosa-special.webp"
+    },
+    {
+      "title": "File:The Bayview Restaurant, Guantanamo.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/The_Bayview_Restaurant%2C_Guantanamo.jpg/960px-The_Bayview_Restaurant%2C_Guantanamo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/healthy/paneer-tikka-salad-regular.webp"
+    },
+    {
+      "title": "File:Wholesome Breakfast Spread.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wholesome_Breakfast_Spread.jpg/960px-Wholesome_Breakfast_Spread.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/healthy/paneer-tikka-salad-special.webp"
+    },
+    {
+      "title": "File:Cashew paneer & Veg Biriyani.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Cashew_paneer_%26_Veg_Biriyani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "path": "/assets/dishes_webp/biryani/paneer-biryani-combo.webp"
+    },
+    {
+      "title": "File:Pulao.png",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pulao.png/960px-Pulao.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/biryani/paneer-biryani-large.webp"
+    },
+    {
+      "title": "File:Veg Biriyani Vishwanand 2026-01-28.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Veg_Biriyani_Vishwanand_2026-01-28.jpg/960px-Veg_Biriyani_Vishwanand_2026-01-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/biryani/paneer-biryani-regular.webp"
+    },
+    {
+      "title": "File:CHIKKI-India-Gujarat.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/CHIKKI-India-Gujarat.jpg/960px-CHIKKI-India-Gujarat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/desserts/peanut-chikki-large.webp"
+    },
+    {
+      "title": "File:Groundnut chikki.JPG",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Groundnut_chikki.JPG/960px-Groundnut_chikki.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/desserts/peanut-chikki-combo.webp"
+    },
+    {
+      "title": "File:Gudadani.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Gudadani.jpg/960px-Gudadani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/desserts/peanut-chikki.webp"
+    },
+    {
+      "title": "File:Homemade Chikki.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Homemade_Chikki.jpg/960px-Homemade_Chikki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/desserts/peanut-chikki-special.webp"
+    },
+    {
+      "title": "File:Delicious Indian breakfast Upma.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Delicious_Indian_breakfast_Upma.jpg/960px-Delicious_Indian_breakfast_Upma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/south-indian/rava-upma-combo.webp"
+    },
+    {
+      "title": "File:South Indian Breakfast of Upma.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/South_Indian_Breakfast_of_Upma.jpg/960px-South_Indian_Breakfast_of_Upma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/south-indian/rava-upma-special.webp"
+    },
+    {
+      "title": "File:Hakka Noodles, Veg Manchurian PK009.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Hakka_Noodles%2C_Veg_Manchurian_PK009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "path": "/assets/dishes_webp/chinese/veg-hakka-noodles-regular.webp"
+    },
+    {
+      "title": "File:Hakka Noodles Veg.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hakka_Noodles_Veg.jpg/960px-Hakka_Noodles_Veg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/chinese/veg-hakka-noodles.webp"
+    },
+    {
+      "title": "File:Hakka noodles combo-roadside stall-Dacre's lane-West Bengal-01.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Hakka_noodles_combo-roadside_stall-Dacre%27s_lane-West_Bengal-01.jpg/960px-Hakka_noodles_combo-roadside_stall-Dacre%27s_lane-West_Bengal-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/chinese/veg-hakka-noodles-special.webp"
+    },
+    {
+      "title": "Veg Thali (Coastal)",
+      "source": "Nano Banana Studio",
+      "path": "/assets/dishes_webp/seafood/veg-thali-coastal.webp"
+    },
+    {
+      "title": "File:INDIAN thali.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/INDIAN_thali.jpg/960px-INDIAN_thali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/seafood/veg-thali-coastal-special.webp"
+    },
+    {
+      "title": "File:Indian Vegetarian Thali.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Indian_Vegetarian_Thali.jpg/960px-Indian_Vegetarian_Thali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/seafood/veg-thali-coastal-large.webp"
+    },
+    {
+      "title": "File:Indian vegetarian thali.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Indian_vegetarian_thali.jpg/960px-Indian_vegetarian_thali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/seafood/veg-thali-coastal-regular.webp"
+    },
+    {
+      "title": "File:South Indian food at Sambarpot, Lajpat Nagar 2, New Delhi.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/South_Indian_food_at_Sambarpot%2C_Lajpat_Nagar_2%2C_New_Delhi.jpg/960px-South_Indian_food_at_Sambarpot%2C_Lajpat_Nagar_2%2C_New_Delhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/dishes_webp/seafood/veg-thali-coastal-combo.webp"
+    },
+    {
+      "title": "File:Biryani Raita.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Biryani_Raita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "path": "/assets/restaurants_webp/biryani-2.webp"
+    },
+    {
+      "title": "File:Hyderabadi Biryani with Raita, Mirchi Ka Salan and Salad.JPG",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Hyderabadi_Biryani_with_Raita%2C_Mirchi_Ka_Salan_and_Salad.JPG/960px-Hyderabadi_Biryani_with_Raita%2C_Mirchi_Ka_Salan_and_Salad.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/biryani-3.webp"
+    },
+    {
+      "title": "File:Hyderabadi egg biryani.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Hyderabadi_egg_biryani.jpg/960px-Hyderabadi_egg_biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/biryani-4.webp"
+    },
+    {
+      "title": "File:Hyderabadi vegetarian dum biryani with soya chunks, raita, and mirchi ka salan in an eco-friendly tray in India.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hyderabadi_vegetarian_dum_biryani_with_soya_chunks%2C_raita%2C_and_mirchi_ka_salan_in_an_eco-friendly_tray_in_India.jpg/960px-Hyderabadi_vegetarian_dum_biryani_with_soya_chunks%2C_raita%2C_and_mirchi_ka_salan_in_an_eco-friendly_tray_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/biryani-5.webp"
+    },
+    {
+      "title": "File:Mughlai Delicacy Vegetable Dum Biryani & Apple Raita.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mughlai_Delicacy_Vegetable_Dum_Biryani_%26_Apple_Raita.jpg/960px-Mughlai_Delicacy_Vegetable_Dum_Biryani_%26_Apple_Raita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/biryani-6.webp"
+    },
+    {
+      "title": "File:Patrel1-Bhatia Residence,Mumbai-Maharashtra.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Patrel1-Bhatia_Residence%2CMumbai-Maharashtra.jpg/960px-Patrel1-Bhatia_Residence%2CMumbai-Maharashtra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/chinese-4.webp"
+    },
+    {
+      "title": "File:Patvelia13-Bhatia Residence,Mumbai-Maharashtra.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Patvelia13-Bhatia_Residence%2CMumbai-Maharashtra.jpg/960px-Patvelia13-Bhatia_Residence%2CMumbai-Maharashtra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/chinese-5.webp"
+    },
+    {
+      "title": "File:Patvelia3-Bhatia Residence,Mumbai-Maharashtra.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Patvelia3-Bhatia_Residence%2CMumbai-Maharashtra.jpg/960px-Patvelia3-Bhatia_Residence%2CMumbai-Maharashtra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/chinese-6.webp"
+    },
+    {
+      "title": "File:Indian Sweets Platter (Jalebi, Jangiri, and Dry Fruit Barfi).jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Indian_Sweets_Platter_%28Jalebi%2C_Jangiri%2C_and_Dry_Fruit_Barfi%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "path": "/assets/restaurants_webp/desserts-4.webp"
+    },
+    {
+      "title": "File:Indian Curry Platter with Pulao, Naan, and Dal Tadka.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Indian_Curry_Platter_with_Pulao%2C_Naan%2C_and_Dal_Tadka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "path": "/assets/restaurants_webp/healthy-4.webp"
+    },
+    {
+      "title": "File:Liat Portal for Foodie Disorder - Roasted chicken with cauliflower broccoli potatoes rice and salad.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Liat_Portal_for_Foodie_Disorder_-_Roasted_chicken_with_cauliflower_broccoli_potatoes_rice_and_salad.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Roasted_chicken_with_cauliflower_broccoli_potatoes_rice_and_salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/healthy-5.webp"
+    },
+    {
+      "title": "File:Coastal Fish Thali with Rava Fried Fish.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Coastal_Fish_Thali_with_Rava_Fried_Fish.jpg/960px-Coastal_Fish_Thali_with_Rava_Fried_Fish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/seafood-4.webp"
+    },
+    {
+      "title": "File:Butter naan,steam rice, spicy crab masala and brinjal fry.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Butter_naan%2Csteam_rice%2C_spicy_crab_masala_and_brinjal_fry.jpg/960px-Butter_naan%2Csteam_rice%2C_spicy_crab_masala_and_brinjal_fry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/seafood-5.webp"
+    },
+    {
+      "title": "File:Benne Masala Dosa.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Benne_Masala_Dosa.jpg/960px-Benne_Masala_Dosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/south-indian-4.webp"
+    },
+    {
+      "title": "File:Crispy South Indian Medu Vada Breakfast Platter on Banana Leaf with Sambar and Chutneys.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Crispy_South_Indian_Medu_Vada_Breakfast_Platter_on_Banana_Leaf_with_Sambar_and_Chutneys.jpg/960px-Crispy_South_Indian_Medu_Vada_Breakfast_Platter_on_Banana_Leaf_with_Sambar_and_Chutneys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/south-indian-5.webp"
+    },
+    {
+      "title": "File:Sa idli stand.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Sa_idli_stand.jpg/960px-Sa_idli_stand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/south-indian-6.webp"
+    },
+    {
+      "title": "File:Bombay pav bhaji.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Bombay_pav_bhaji.jpg/960px-Bombay_pav_bhaji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/street-food-4.webp"
+    },
+    {
+      "title": "File:Egg bhurji with pav (bread).jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Egg_bhurji_with_pav_%28bread%29.jpg/960px-Egg_bhurji_with_pav_%28bread%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/street-food-5.webp"
+    },
+    {
+      "title": "File:Mr.pav bhaji.jpg",
+      "source": "Wikimedia Commons",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mr.pav_bhaji.jpg/960px-Mr.pav_bhaji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "path": "/assets/restaurants_webp/street-food-6.webp"
+    }
+  ]
+}

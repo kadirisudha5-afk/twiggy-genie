@@ -138,16 +138,34 @@ async def test_mcp_eight_tools_eval_token_and_authenticated_commerce_flow(seeded
                     assert prev_data["requires_confirmation"] is True
                     assert prev_data["estimated_eta_minutes"] > 0
 
+                    valid_mcp_address = {
+                        "full_name": "MCP Customer",
+                        "mobile_number": "+91 9876543210",
+                        "house_number": "No. 24",
+                        "street_name": "Church Street",
+                        "locality": "Ashok Nagar",
+                        "city": "Bengaluru",
+                        "district": "Bengaluru Urban",
+                        "state": "Karnataka",
+                        "pin_code": "560001",
+                    }
+
                     # Invalid confirmation_id rejected
                     bad_place = await session.call_tool(
                         "place_order",
-                        {"confirmation_id": "conf_invalid"},
+                        {
+                            "confirmation_id": "conf_invalid",
+                            "delivery_address_details": valid_mcp_address,
+                        },
                     )
                     assert bad_place.is_error is True
 
                     place_res = await session.call_tool(
                         "place_order",
-                        {"confirmation_id": conf_id},
+                        {
+                            "confirmation_id": conf_id,
+                            "delivery_address_details": valid_mcp_address,
+                        },
                     )
                     assert not place_res.is_error
                     order_data = json.loads(place_res.content[0].text)

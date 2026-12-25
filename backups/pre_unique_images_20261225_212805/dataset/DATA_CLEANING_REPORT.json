@@ -1,0 +1,11 @@
+{
+  "raw_restaurants": 120,
+  "raw_dishes": 3000,
+  "cleaned_restaurants": 120,
+  "cleaned_dishes": 2118,
+  "exact_duplicates_removed": 882,
+  "restaurant_images_assigned": 120,
+  "dish_photo_images": 1679,
+  "dish_category_fallbacks": 439,
+  "unique_base_dishes": 46
+}

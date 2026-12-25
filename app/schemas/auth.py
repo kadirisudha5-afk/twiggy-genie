@@ -7,6 +7,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
+from app.schemas.address import DeliveryAddressDetails
 from app.seed.import_dataset import normalize_allergen_list
 
 DietType = Literal["veg", "jain", "eggetarian", "nonveg"]
@@ -99,6 +100,7 @@ class UserProfileOut(BaseModel):
     allergens: list[str]
     city: str
     delivery_address: str
+    saved_address_details: DeliveryAddressDetails | None = None
     lat: float | None
     lng: float | None
     default_budget_inr: float | None
@@ -114,6 +116,7 @@ class UserProfileUpdate(BaseModel):
     allergens: list[str] | None = None
     city: str | None = Field(default=None, min_length=2, max_length=64)
     delivery_address: str | None = Field(default=None, max_length=500)
+    saved_address_details: DeliveryAddressDetails | None = None
     lat: float | None = Field(default=None, ge=-90.0, le=90.0)
     lng: float | None = Field(default=None, ge=-180.0, le=180.0)
     default_budget_inr: float | None = Field(default=None, gt=0.0)

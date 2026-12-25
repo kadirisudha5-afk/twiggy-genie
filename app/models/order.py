@@ -5,7 +5,7 @@ from __future__ import annotations
 import uuid
 from datetime import datetime, timezone
 
-from sqlalchemy import Boolean, DateTime, Float, ForeignKey, Integer, String
+from sqlalchemy import JSON, Boolean, DateTime, Float, ForeignKey, Integer, String
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
@@ -32,6 +32,7 @@ class Order(Base):
     confirmation_id: Mapped[str | None] = mapped_column(String(64), unique=True, nullable=True)
     delivery_address: Mapped[str] = mapped_column(String(500), nullable=False)
     delivery_city: Mapped[str] = mapped_column(String(64), nullable=False)
+    delivery_address_details: Mapped[dict | None] = mapped_column(JSON, nullable=True)
 
     subtotal_inr: Mapped[float] = mapped_column(Float, nullable=False)
     delivery_fee_inr: Mapped[float] = mapped_column(Float, nullable=False)

@@ -11,7 +11,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/south-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-1.webp"
  },
  {
   "id": "R002",
@@ -25,7 +25,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/south-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-3.webp"
  },
  {
   "id": "R003",
@@ -39,7 +39,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/chinese-1.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-1.webp"
  },
  {
   "id": "R004",
@@ -53,7 +53,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/biryani-1.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-1.webp"
  },
  {
   "id": "R005",
@@ -67,7 +67,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/street-food-1.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-1.webp"
  },
  {
   "id": "R006",
@@ -81,7 +81,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/healthy-1.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-1.webp"
  },
  {
   "id": "R007",
@@ -95,7 +95,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/desserts-1.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-1.webp"
  },
  {
   "id": "R008",
@@ -109,7 +109,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/street-food-2.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-3.webp"
  },
  {
   "id": "R009",
@@ -123,7 +123,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/north-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-1.webp"
  },
  {
   "id": "R010",
@@ -137,7 +137,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/south-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-4.webp"
  },
  {
   "id": "R011",
@@ -151,7 +151,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/chinese-2.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-2.webp"
  },
  {
   "id": "R012",
@@ -165,7 +165,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/biryani-2.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-2.webp"
  },
  {
   "id": "R013",
@@ -179,7 +179,7 @@
   "open_hours": "10:00-23:00",
   "is_open": false,
   "price_band": 3,
-  "image_url": "/assets/restaurants/street-food-3.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-4.webp"
  },
  {
   "id": "R014",
@@ -193,7 +193,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/healthy-2.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-2.webp"
  },
  {
   "id": "R015",
@@ -207,7 +207,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/seafood-1.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-1.webp"
  },
  {
   "id": "R016",
@@ -221,7 +221,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/seafood-2.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-3.webp"
  },
  {
   "id": "R017",
@@ -235,7 +235,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/north-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-3.webp"
  },
  {
   "id": "R018",
@@ -249,7 +249,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/south-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-5.webp"
  },
  {
   "id": "R019",
@@ -263,7 +263,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/chinese-3.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-3.webp"
  },
  {
   "id": "R020",
@@ -277,7 +277,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/biryani-3.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-3.webp"
  },
  {
   "id": "R021",
@@ -291,7 +291,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/street-food-1.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-5.webp"
  },
  {
   "id": "R022",
@@ -305,7 +305,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/seafood-3.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-4.webp"
  },
  {
   "id": "R023",
@@ -319,7 +319,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/desserts-2.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-2.webp"
  },
  {
   "id": "R024",
@@ -333,7 +333,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/seafood-1.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-5.webp"
  },
  {
   "id": "R025",
@@ -347,7 +347,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/north-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-4.webp"
  },
  {
   "id": "R026",
@@ -361,7 +361,7 @@
   "open_hours": "10:00-23:00",
   "is_open": false,
   "price_band": 1,
-  "image_url": "/assets/restaurants/south-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-6.webp"
  },
  {
   "id": "R027",
@@ -375,7 +375,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/chinese-1.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-4.webp"
  },
  {
   "id": "R028",
@@ -389,7 +389,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/biryani-1.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-4.webp"
  },
  {
   "id": "R029",
@@ -403,7 +403,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/south-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-2.webp"
  },
  {
   "id": "R030",
@@ -417,7 +417,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/healthy-3.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-3.webp"
  },
  {
   "id": "R031",
@@ -431,7 +431,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/desserts-3.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-3.webp"
  },
  {
   "id": "R032",
@@ -445,7 +445,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/seafood-2.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-6.webp"
  },
  {
   "id": "R033",
@@ -459,7 +459,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/north-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-5.webp"
  },
  {
   "id": "R034",
@@ -473,7 +473,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/south-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-7.webp"
  },
  {
   "id": "R035",
@@ -487,7 +487,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/chinese-2.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-5.webp"
  },
  {
   "id": "R036",
@@ -501,7 +501,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/biryani-2.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-5.webp"
  },
  {
   "id": "R037",
@@ -515,7 +515,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/street-food-2.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-6.webp"
  },
  {
   "id": "R038",
@@ -529,7 +529,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/healthy-1.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-4.webp"
  },
  {
   "id": "R039",
@@ -543,7 +543,7 @@
   "open_hours": "10:00-23:00",
   "is_open": false,
   "price_band": 2,
-  "image_url": "/assets/restaurants/desserts-1.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-4.webp"
  },
  {
   "id": "R040",
@@ -557,7 +557,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/seafood-3.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-2.webp"
  },
  {
   "id": "R041",
@@ -571,7 +571,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/north-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-6.webp"
  },
  {
   "id": "R042",
@@ -585,7 +585,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/south-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-8.webp"
  },
  {
   "id": "R043",
@@ -599,7 +599,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/north-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-2.webp"
  },
  {
   "id": "R044",
@@ -613,7 +613,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/biryani-3.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-6.webp"
  },
  {
   "id": "R045",
@@ -627,7 +627,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/street-food-3.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-2.webp"
  },
  {
   "id": "R046",
@@ -641,7 +641,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/healthy-2.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-5.webp"
  },
  {
   "id": "R047",
@@ -655,7 +655,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/desserts-2.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-5.webp"
  },
  {
   "id": "R048",
@@ -669,7 +669,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/seafood-1.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-7.webp"
  },
  {
   "id": "R049",
@@ -683,7 +683,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/north-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-7.webp"
  },
  {
   "id": "R050",
@@ -697,7 +697,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/street-food-1.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-7.webp"
  },
  {
   "id": "R051",
@@ -711,7 +711,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/chinese-3.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-6.webp"
  },
  {
   "id": "R052",
@@ -725,7 +725,7 @@
   "open_hours": "10:00-23:00",
   "is_open": false,
   "price_band": 1,
-  "image_url": "/assets/restaurants/biryani-1.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-7.webp"
  },
  {
   "id": "R053",
@@ -739,7 +739,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/street-food-2.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-8.webp"
  },
  {
   "id": "R054",
@@ -753,7 +753,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/healthy-3.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-6.webp"
  },
  {
   "id": "R055",
@@ -767,7 +767,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/desserts-3.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-6.webp"
  },
  {
   "id": "R056",
@@ -781,7 +781,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/seafood-2.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-8.webp"
  },
  {
   "id": "R057",
@@ -795,7 +795,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/healthy-1.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-7.webp"
  },
  {
   "id": "R058",
@@ -809,7 +809,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/south-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-9.webp"
  },
  {
   "id": "R059",
@@ -823,7 +823,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/chinese-1.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-7.webp"
  },
  {
   "id": "R060",
@@ -837,7 +837,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/biryani-2.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-8.webp"
  },
  {
   "id": "R061",
@@ -851,7 +851,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/street-food-3.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-9.webp"
  },
  {
   "id": "R062",
@@ -865,7 +865,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/healthy-2.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-1.webp"
  },
  {
   "id": "R063",
@@ -879,7 +879,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/desserts-1.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-7.webp"
  },
  {
   "id": "R064",
@@ -893,7 +893,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/south-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-10.webp"
  },
  {
   "id": "R065",
@@ -907,7 +907,7 @@
   "open_hours": "10:00-23:00",
   "is_open": false,
   "price_band": 2,
-  "image_url": "/assets/restaurants/north-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-8.webp"
  },
  {
   "id": "R066",
@@ -921,7 +921,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/south-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-11.webp"
  },
  {
   "id": "R067",
@@ -935,7 +935,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/chinese-2.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-8.webp"
  },
  {
   "id": "R068",
@@ -949,7 +949,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/biryani-3.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-9.webp"
  },
  {
   "id": "R069",
@@ -963,7 +963,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/street-food-1.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-1.webp"
  },
  {
   "id": "R070",
@@ -977,7 +977,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/healthy-3.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-2.webp"
  },
  {
   "id": "R071",
@@ -991,7 +991,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/south-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-1.webp"
  },
  {
   "id": "R072",
@@ -1005,7 +1005,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/seafood-3.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-9.webp"
  },
  {
   "id": "R073",
@@ -1019,7 +1019,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/north-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-9.webp"
  },
  {
   "id": "R074",
@@ -1033,7 +1033,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/south-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-3.webp"
  },
  {
   "id": "R075",
@@ -1047,7 +1047,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/chinese-3.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-9.webp"
  },
  {
   "id": "R076",
@@ -1061,7 +1061,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/biryani-1.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-10.webp"
  },
  {
   "id": "R077",
@@ -1075,7 +1075,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/street-food-2.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-3.webp"
  },
  {
   "id": "R078",
@@ -1089,7 +1089,7 @@
   "open_hours": "10:00-23:00",
   "is_open": false,
   "price_band": 1,
-  "image_url": "/assets/restaurants/north-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-10.webp"
  },
  {
   "id": "R079",
@@ -1103,7 +1103,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/desserts-2.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-8.webp"
  },
  {
   "id": "R080",
@@ -1117,7 +1117,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/seafood-1.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-1.webp"
  },
  {
   "id": "R081",
@@ -1131,7 +1131,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/north-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-11.webp"
  },
  {
   "id": "R082",
@@ -1145,7 +1145,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/south-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-4.webp"
  },
  {
   "id": "R083",
@@ -1159,7 +1159,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/chinese-1.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-10.webp"
  },
  {
   "id": "R084",
@@ -1173,7 +1173,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/biryani-2.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-11.webp"
  },
  {
   "id": "R085",
@@ -1187,7 +1187,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/south-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-5.webp"
  },
  {
   "id": "R086",
@@ -1201,7 +1201,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/healthy-1.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-3.webp"
  },
  {
   "id": "R087",
@@ -1215,7 +1215,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/desserts-3.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-9.webp"
  },
  {
   "id": "R088",
@@ -1229,7 +1229,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/seafood-2.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-3.webp"
  },
  {
   "id": "R089",
@@ -1243,7 +1243,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/north-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-1.webp"
  },
  {
   "id": "R090",
@@ -1257,7 +1257,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/south-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-6.webp"
  },
  {
   "id": "R091",
@@ -1271,7 +1271,7 @@
   "open_hours": "10:00-23:00",
   "is_open": false,
   "price_band": 2,
-  "image_url": "/assets/restaurants/chinese-2.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-1.webp"
  },
  {
   "id": "R092",
@@ -1285,7 +1285,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/chinese-3.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-2.webp"
  },
  {
   "id": "R093",
@@ -1299,7 +1299,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/street-food-3.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-4.webp"
  },
  {
   "id": "R094",
@@ -1313,7 +1313,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/healthy-2.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-4.webp"
  },
  {
   "id": "R095",
@@ -1327,7 +1327,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/desserts-1.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-1.webp"
  },
  {
   "id": "R096",
@@ -1341,7 +1341,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/seafood-3.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-4.webp"
  },
  {
   "id": "R097",
@@ -1355,7 +1355,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/north-indian-1.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-3.webp"
  },
  {
   "id": "R098",
@@ -1369,7 +1369,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/south-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-2.webp"
  },
  {
   "id": "R099",
@@ -1383,7 +1383,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/seafood-1.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-5.webp"
  },
  {
   "id": "R100",
@@ -1397,7 +1397,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/biryani-3.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-1.webp"
  },
  {
   "id": "R101",
@@ -1411,7 +1411,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/street-food-1.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-5.webp"
  },
  {
   "id": "R102",
@@ -1425,7 +1425,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/healthy-3.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-5.webp"
  },
  {
   "id": "R103",
@@ -1439,7 +1439,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/desserts-2.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-2.webp"
  },
  {
   "id": "R104",
@@ -1453,7 +1453,7 @@
   "open_hours": "10:00-23:00",
   "is_open": false,
   "price_band": 2,
-  "image_url": "/assets/restaurants/seafood-2.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-6.webp"
  },
  {
   "id": "R105",
@@ -1467,7 +1467,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/north-indian-2.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-4.webp"
  },
  {
   "id": "R106",
@@ -1481,7 +1481,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/healthy-1.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-6.webp"
  },
  {
   "id": "R107",
@@ -1495,7 +1495,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/chinese-1.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-3.webp"
  },
  {
   "id": "R108",
@@ -1509,7 +1509,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/biryani-1.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-2.webp"
  },
  {
   "id": "R109",
@@ -1523,7 +1523,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/street-food-2.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-6.webp"
  },
  {
   "id": "R110",
@@ -1537,7 +1537,7 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/healthy-2.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-7.webp"
  },
  {
   "id": "R111",
@@ -1551,7 +1551,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/desserts-3.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-3.webp"
  },
  {
   "id": "R112",
@@ -1565,7 +1565,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/seafood-3.jpg"
+  "image_url": "/assets/restaurants_curated/seafood-2.webp"
  },
  {
   "id": "R113",
@@ -1579,7 +1579,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/north-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/north-indian-5.webp"
  },
  {
   "id": "R114",
@@ -1593,7 +1593,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/south-indian-3.jpg"
+  "image_url": "/assets/restaurants_curated/south-indian-7.webp"
  },
  {
   "id": "R115",
@@ -1607,7 +1607,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 3,
-  "image_url": "/assets/restaurants/chinese-2.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-4.webp"
  },
  {
   "id": "R116",
@@ -1621,7 +1621,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/biryani-2.jpg"
+  "image_url": "/assets/restaurants_curated/biryani-3.webp"
  },
  {
   "id": "R117",
@@ -1635,7 +1635,7 @@
   "open_hours": "10:00-23:00",
   "is_open": false,
   "price_band": 2,
-  "image_url": "/assets/restaurants/street-food-3.jpg"
+  "image_url": "/assets/restaurants_curated/street-food-2.webp"
  },
  {
   "id": "R118",
@@ -1649,7 +1649,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/healthy-3.jpg"
+  "image_url": "/assets/restaurants_curated/healthy-1.webp"
  },
  {
   "id": "R119",
@@ -1663,7 +1663,7 @@
   "open_hours": "10:00-23:00",
   "is_open": true,
   "price_band": 2,
-  "image_url": "/assets/restaurants/desserts-1.jpg"
+  "image_url": "/assets/restaurants_curated/desserts-4.webp"
  },
  {
   "id": "R120",
@@ -1677,6 +1677,6 @@
   "open_hours": "18:00-02:00",
   "is_open": true,
   "price_band": 1,
-  "image_url": "/assets/restaurants/chinese-3.jpg"
+  "image_url": "/assets/restaurants_curated/chinese-5.webp"
  }
 ]

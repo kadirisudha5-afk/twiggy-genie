@@ -11,6 +11,20 @@ from app.db.session import get_session_factory
 from app.models.confirmation import Confirmation
 
 
+VALID_TEST_ADDRESS = {
+    "full_name": "Order Lifecycle User",
+    "mobile_number": "+91 9876543210",
+    "house_number": "Flat 301",
+    "street_name": "100 Feet Road",
+    "locality": "Indiranagar",
+    "landmark": "Near KFC Signal",
+    "city": "Bengaluru",
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "pin_code": "560038",
+}
+
+
 def test_order_preview_confirmation_security_and_high_value_guardrail(client, register_and_login) -> None:
     _, _, headers = register_and_login(
         email="order.flow@example.com",
@@ -53,7 +67,12 @@ def test_order_preview_confirmation_security_and_high_value_guardrail(client, re
     invalid_conf = client.post(
         "/api/v1/orders/place",
         headers=headers,
-        json={"confirmation_id": "conf_nonexistent", "confirm_high_value": True, "confirm_budget_override": True},
+        json={
+            "confirmation_id": "conf_nonexistent",
+            "confirm_high_value": True,
+            "confirm_budget_override": True,
+            "delivery_address_details": VALID_TEST_ADDRESS,
+        },
     )
     assert invalid_conf.status_code == 422
     assert invalid_conf.json()["error"] == "confirmation_invalid"
@@ -63,7 +82,7 @@ def test_order_preview_confirmation_security_and_high_value_guardrail(client, re
     cross_user = client.post(
         "/api/v1/orders/place",
         headers=other_headers,
-        json={"confirmation_id": conf_id},
+        json={"confirmation_id": conf_id, "delivery_address_details": VALID_TEST_ADDRESS},
     )
     assert cross_user.status_code == 403
 
@@ -71,7 +90,11 @@ def test_order_preview_confirmation_security_and_high_value_guardrail(client, re
     no_hv = client.post(
         "/api/v1/orders/place",
         headers=headers,
-        json={"confirmation_id": conf_id, "confirm_high_value": False},
+        json={
+            "confirmation_id": conf_id,
+            "confirm_high_value": False,
+            "delivery_address_details": VALID_TEST_ADDRESS,
+        },
     )
     assert no_hv.status_code == 422
     assert no_hv.json()["error"] == "high_value_confirmation_required"
@@ -80,7 +103,12 @@ def test_order_preview_confirmation_security_and_high_value_guardrail(client, re
     no_budget_override = client.post(
         "/api/v1/orders/place",
         headers=headers,
-        json={"confirmation_id": conf_id, "confirm_high_value": True, "confirm_budget_override": False},
+        json={
+            "confirmation_id": conf_id,
+            "confirm_high_value": True,
+            "confirm_budget_override": False,
+            "delivery_address_details": VALID_TEST_ADDRESS,
+        },
     )
     assert no_budget_override.status_code == 422
     assert no_budget_override.json()["error"] == "budget_exceeded"
@@ -93,6 +121,7 @@ def test_order_preview_confirmation_security_and_high_value_guardrail(client, re
             "confirmation_id": conf_id,
             "confirm_high_value": True,
             "confirm_budget_override": True,
+            "delivery_address_details": VALID_TEST_ADDRESS,
             "idempotency_key": "idem-high-value-001",
         },
     )
@@ -123,7 +152,11 @@ def test_order_preview_confirmation_security_and_high_value_guardrail(client, re
     reused = client.post(
         "/api/v1/orders/place",
         headers=headers,
-        json={"confirmation_id": conf_id, "confirm_budget_override": True},
+        json={
+            "confirmation_id": conf_id,
+            "confirm_budget_override": True,
+            "delivery_address_details": VALID_TEST_ADDRESS,
+        },
     )
     assert reused.status_code == 409
 
@@ -143,7 +176,7 @@ def test_expired_and_modified_cart_confirmations_rejected(client, register_and_l
     modified_resp = client.post(
         "/api/v1/orders/place",
         headers=headers,
-        json={"confirmation_id": conf_1},
+        json={"confirmation_id": conf_1, "delivery_address_details": VALID_TEST_ADDRESS},
     )
     assert modified_resp.status_code == 409
 
@@ -161,7 +194,7 @@ def test_expired_and_modified_cart_confirmations_rejected(client, register_and_l
     expired_resp = client.post(
         "/api/v1/orders/place",
         headers=headers,
-        json={"confirmation_id": conf_2},
+        json={"confirmation_id": conf_2, "delivery_address_details": VALID_TEST_ADDRESS},
     )
     assert expired_resp.status_code == 422
     assert expired_resp.json()["error"] == "confirmation_invalid"
@@ -176,7 +209,11 @@ def test_order_lifecycle_simulator_tracking_and_cancellation(client, register_an
     )
     client.post("/api/v1/cart/items", headers=headers, json={"dish_id": "D0001", "quantity": 1})
     conf_id = client.post("/api/v1/orders/preview", headers=headers, json={}).json()["confirmation_id"]
-    placed = client.post("/api/v1/orders/place", headers=headers, json={"confirmation_id": conf_id})
+    placed = client.post(
+        "/api/v1/orders/place",
+        headers=headers,
+        json={"confirmation_id": conf_id, "delivery_address_details": VALID_TEST_ADDRESS},
+    )
     assert placed.status_code == 201
     order_id = placed.json()["id"]
 
@@ -205,7 +242,11 @@ def test_order_lifecycle_simulator_tracking_and_cancellation(client, register_an
     # Test immediate cancellation while PLACED
     client.post("/api/v1/cart/items", headers=headers, json={"dish_id": "D0001", "quantity": 1})
     conf_cancel = client.post("/api/v1/orders/preview", headers=headers, json={}).json()["confirmation_id"]
-    order_to_cancel = client.post("/api/v1/orders/place", headers=headers, json={"confirmation_id": conf_cancel}).json()["id"]
+    order_to_cancel = client.post(
+        "/api/v1/orders/place",
+        headers=headers,
+        json={"confirmation_id": conf_cancel, "delivery_address_details": VALID_TEST_ADDRESS},
+    ).json()["id"]
     cancelled = client.post(f"/api/v1/orders/{order_to_cancel}/cancel", headers=headers)
     assert cancelled.status_code == 200
     assert cancelled.json()["status"] == "CANCELLED"

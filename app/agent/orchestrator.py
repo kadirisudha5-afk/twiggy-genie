@@ -322,11 +322,13 @@ async def run_agent_turn_stream(
                     f"Please reply **\"confirm high value\"** to explicitly authorize placing this order."
                 )
             else:
-                place_args = {
+                place_args: dict[str, Any] = {
                     "confirmation_id": pending_conf,
                     "confirm_high_value": needs_hv,
                     "confirm_budget_override": needs_budget or needs_hv,
                 }
+                if user.saved_address_details:
+                    place_args["delivery_address_details"] = user.saved_address_details
                 yield {"event": "tool_call", "data": {"toolName": "place_order", "args": place_args}}
                 res = await invoke(
                     "place_order",
@@ -345,7 +347,15 @@ async def run_agent_turn_stream(
                 else:
                     if res.error and "already been consumed" in res.error:
                         new_memory.pop("pending_confirmation_id", None)
-                    final_text = f"Could not place order: {res.error}"
+                    if res.error and "delivery address" in res.error.lower():
+                        final_text = (
+                            f"Could not place order: {res.error}\n\n"
+                            "Please complete your mandatory delivery address (Full Name, Mobile Number, "
+                            "House/Flat No., Street, Village/Area, City, District, State, and 6-digit PIN Code) "
+                            "in the Checkout window or your Profile before placing the order."
+                        )
+                    else:
+                        final_text = f"Could not place order: {res.error}"
 
         # 2. Ambiguous / underspecified requests -> ask clarifying question
         elif re.fullmatch(r"(something nice|anything|surprise me|food|hungry|lunch|dinner|breakfast|help)[.!?]*", lower):

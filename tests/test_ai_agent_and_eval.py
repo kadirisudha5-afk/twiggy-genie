@@ -95,14 +95,44 @@ async def test_ai_agent_multiturn_clarifying_high_value_and_tracking(seeded_data
             )
             assert idor_hist.status_code == 404
 
-            # High-value >2000 requires double confirmation
+            # Without a saved structured address, chat confirmation must refuse placing order
+            no_addr_resp = await client.post(
+                "/api/v1/chat",
+                headers=headers,
+                json={"session_id": session_id, "message": "yes confirm"},
+            )
+            assert no_addr_resp.status_code == 200
+            assert no_addr_resp.json()["message"]["order"] is None
+            assert "delivery address" in no_addr_resp.json()["message"]["content"].lower()
+
+            # Save mandatory structured delivery address on profile, then confirm order
+            save_addr = await client.put(
+                "/api/v1/users/me",
+                headers=headers,
+                json={
+                    "saved_address_details": {
+                        "full_name": "Eval Customer",
+                        "mobile_number": "+91 9876543210",
+                        "house_number": "42B",
+                        "street_name": "100 Feet Road",
+                        "locality": "Indiranagar",
+                        "landmark": "Near Metro",
+                        "city": "Bengaluru",
+                        "district": "Bengaluru Urban",
+                        "state": "Karnataka",
+                        "pin_code": "560038",
+                    }
+                },
+            )
+            assert save_addr.status_code == 200
+
+            # Confirm and place order cleanly with saved mandatory address
             place_first = await client.post(
                 "/api/v1/chat",
                 headers=headers,
                 json={"session_id": session_id, "message": "yes confirm"},
             )
             assert place_first.status_code == 200
-            # Total is 3*343*1.05 = 1080.45 (<2000), wait: 1+2=3 items, >600 budget! So it places with budget override flag or ask?
             # Verify order placed and trackable
             assert place_first.json()["message"]["order"] is not None
 

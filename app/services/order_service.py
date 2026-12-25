@@ -24,6 +24,7 @@ from app.schemas.order import (
     OrderStatusEventOut,
     OrderTrackOut,
 )
+from app.services.address_validator import format_delivery_address, validate_delivery_address
 from app.services.confirmation_service import (
     create_confirmation,
     validate_and_consume_confirmation,
@@ -137,6 +138,7 @@ def _serialize_order(order: Order) -> OrderOut:
         status=order.status,
         delivery_address=order.delivery_address,
         delivery_city=order.delivery_city,
+        delivery_address_details=order.delivery_address_details,
         subtotal_inr=order.subtotal_inr,
         delivery_fee_inr=order.delivery_fee_inr,
         taxes_inr=order.taxes_inr,
@@ -264,8 +266,21 @@ def preview_order(
         warnings.append(
             f"Order total INR {total:.2f} exceeds INR {threshold:.2f}; explicit high-value re-confirmation required."
         )
-    if not user.delivery_address and not delivery_address:
-        warnings.append("No street address saved on profile; using city default placeholder.")
+    if not user.saved_address_details and not delivery_address:
+        warnings.append(
+            "Complete delivery address is required before placing this order."
+        )
+
+    saved_preview_addr = None
+    if user.saved_address_details:
+        try:
+            validated_saved = validate_delivery_address(user.saved_address_details)
+            saved_preview_addr = {
+                k: v for k, v in validated_saved.items() if k != "special_instructions"
+            }
+            resolved_address = format_delivery_address(saved_preview_addr)
+        except ValidationRuleError:
+            saved_preview_addr = None
 
     confirmation = create_confirmation(
         session,
@@ -284,7 +299,10 @@ def preview_order(
         restaurant_image_url=restaurant.image_url,
         restaurant_is_open=restaurant.is_open,
         delivery_address=resolved_address,
-        delivery_city=user.city,
+        delivery_city=(
+            saved_preview_addr["city"] if saved_preview_addr else user.city
+        ),
+        delivery_address_details=saved_preview_addr,
         items=items_summary,
         subtotal_inr=round(subtotal, 2),
         delivery_fee_inr=delivery_fee,
@@ -328,9 +346,28 @@ def place_order(
         raise ValidationRuleError(
             "Special instructions contain disallowed instruction-like text."
         )
+    if contains_injection_attempt(payload.delivery_address):
+        raise ValidationRuleError(
+            "Delivery address contains disallowed instruction-like text."
+        )
 
     cart, restaurant = _load_validated_cart(session, user)
-    resolved_address = _resolve_delivery_address(user, payload.delivery_address)
+    address_source = (
+        payload.delivery_address_details
+        if payload.delivery_address_details is not None
+        else user.saved_address_details
+    )
+    validated_address = validate_delivery_address(address_source)
+    persisted_address_details = {
+        k: v for k, v in validated_address.items() if k != "special_instructions"
+    }
+    resolved_address = format_delivery_address(persisted_address_details)
+    resolved_city = persisted_address_details["city"]
+    resolved_instructions = (
+        payload.special_instructions.strip()
+        if payload.special_instructions and payload.special_instructions.strip()
+        else validated_address.get("special_instructions")
+    )
 
     subtotal = round(sum(float(item.dish.price) * item.quantity for item in cart.items), 2)
     delivery_fee, taxes, total = compute_order_pricing(subtotal)
@@ -374,7 +411,8 @@ def place_order(
         confirmation_id=payload.confirmation_id,
         status="PLACED",
         delivery_address=resolved_address,
-        delivery_city=user.city,
+        delivery_city=resolved_city,
+        delivery_address_details=persisted_address_details,
         subtotal_inr=subtotal,
         delivery_fee_inr=delivery_fee,
         taxes_inr=taxes,
@@ -384,11 +422,11 @@ def place_order(
         estimated_eta_minutes=eta,
         high_value_confirmed=payload.confirm_high_value
         or total <= get_settings().order_high_value_threshold_inr,
-        special_instructions=payload.special_instructions.strip()
-        if payload.special_instructions
-        else None,
+        special_instructions=resolved_instructions,
         idempotency_key=payload.idempotency_key,
     )
+    user.saved_address_details = persisted_address_details
+    user.delivery_address = resolved_address
     session.add(order)
     session.flush()
 
@@ -463,6 +501,7 @@ def track_order(session: Session, user: User, order_id: str) -> OrderTrackOut:
         restaurant_name=order_out.restaurant_name,
         restaurant_image_url=order_out.restaurant_image_url,
         delivery_address=order_out.delivery_address,
+        delivery_address_details=order_out.delivery_address_details,
         estimated_eta_minutes=order_out.estimated_eta_minutes,
         updated_at=order_out.updated_at,
         events=order_out.events,

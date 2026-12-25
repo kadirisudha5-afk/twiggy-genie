@@ -10,6 +10,7 @@ from mcp.server.mcpserver import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
 from mcp.server.streamable_http_manager import StreamableHTTPSessionManager
 from mcp.server.transport_security import TransportSecuritySettings
+from pydantic import ValidationError as PydanticValidationError
 from starlette.applications import Starlette
 from starlette.routing import Route
 
@@ -17,6 +18,7 @@ from app.core.config import get_settings
 from app.db.session import get_session_factory
 from app.mcp.auth import MCPBearerAuthASGIApp, get_current_mcp_user_id
 from app.models.user import User
+from app.schemas.address import DeliveryAddressDetails
 from app.schemas.order import OrderPlaceRequest
 from app.services import auth_service, cart_service, catalog_service, order_service
 from app.services.exceptions import DomainError
@@ -267,8 +269,9 @@ async def preview_order(
     name="place_order",
     description=(
         "Place an order from the authenticated user's cart using the single-use confirmation_id "
-        "from preview_order. Rejects missing, invalid, expired, cross-user, or reused confirmations, "
-        "modified carts, budget violations, and orders over INR 2000 without confirm_high_value=True."
+        "from preview_order. Requires a complete structured delivery_address_details (or a valid "
+        "saved structured customer address), rejects missing, invalid, expired, cross-user, or reused "
+        "confirmations, modified carts, budget violations, and orders over INR 2000 without confirm_high_value=True."
     ),
 )
 async def place_order(
@@ -277,6 +280,7 @@ async def place_order(
     confirm_budget_override: bool = False,
     max_budget_inr: float | None = None,
     delivery_address: str | None = None,
+    delivery_address_details: dict[str, Any] | None = None,
     special_instructions: str | None = None,
     idempotency_key: str | None = None,
 ) -> dict[str, Any]:
@@ -284,12 +288,21 @@ async def place_order(
         session = get_session_factory()()
         try:
             user = _require_authenticated_user(session)
+            parsed_address: DeliveryAddressDetails | None = None
+            if delivery_address_details is not None:
+                try:
+                    parsed_address = DeliveryAddressDetails.model_validate(delivery_address_details)
+                except PydanticValidationError as exc:
+                    err_msgs = [err.get("msg", "Invalid delivery address.") for err in exc.errors()]
+                    raise ToolError("; ".join(err_msgs)) from exc
+
             req = OrderPlaceRequest(
                 confirmation_id=confirmation_id,
                 confirm_high_value=confirm_high_value,
                 confirm_budget_override=confirm_budget_override,
                 max_budget_inr=max_budget_inr,
                 delivery_address=delivery_address,
+                delivery_address_details=parsed_address,
                 special_instructions=special_instructions,
                 idempotency_key=idempotency_key,
             )

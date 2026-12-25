@@ -87,6 +87,26 @@ async def test_complete_12_step_journey_and_ambiguous_approval_guard(seeded_data
                 assert r_amb.json()["message"]["order"] is None
                 assert len((await client.get("/api/v1/orders", headers=headers)).json()) == 0
 
+            # 9b. Save mandatory structured delivery address for user before placing order
+            save_addr = await client.put(
+                "/api/v1/users/me",
+                headers=headers,
+                json={
+                    "saved_address_details": {
+                        "full_name": "Journey Tester",
+                        "mobile_number": "9876543210",
+                        "house_number": "18B",
+                        "street_name": "80 Feet Road",
+                        "locality": "Koramangala",
+                        "city": "Bengaluru",
+                        "district": "Bengaluru Urban",
+                        "state": "Karnataka",
+                        "pin_code": "560034",
+                    }
+                },
+            )
+            assert save_addr.status_code == 200
+
             # 10. Explicit unambiguous confirmation places order
             r_place = await client.post(
                 "/api/v1/chat",
@@ -154,6 +174,26 @@ async def test_agent_high_value_double_confirmation_and_prompt_injection(seeded_
             assert first_ok.status_code == 200
             assert first_ok.json()["message"]["order"] is None
             assert "2,000" in first_ok.json()["message"]["content"]
+
+            # Save mandatory structured delivery address for the customer before placing high-value order
+            save_addr = await client.put(
+                "/api/v1/users/me",
+                headers=headers,
+                json={
+                    "saved_address_details": {
+                        "full_name": "Pune Office Manager",
+                        "mobile_number": "9876543211",
+                        "house_number": "Suite 500",
+                        "street_name": "FC Road",
+                        "locality": "Shivajinagar",
+                        "city": "Pune",
+                        "district": "Pune",
+                        "state": "Maharashtra",
+                        "pin_code": "411004",
+                    }
+                },
+            )
+            assert save_addr.status_code == 200
 
             # Second explicit high-value confirmation places order
             hv_ok = await client.post(

@@ -25,14 +25,14 @@ import { RestaurantCard } from "../components/restaurant/RestaurantCard";
 import type { Restaurant } from "../types/api";
 
 const FOOD_CATEGORIES = [
-  { label: "Biryani", cuisine: "Biryani", img: "/assets/dishes/hyderabadi-chicken-dum-biryani.jpg" },
-  { label: "South Indian", cuisine: "South Indian", img: "/assets/dishes/mysore-masala-dosa.jpg" },
-  { label: "North Indian", cuisine: "North Indian", img: "/assets/dishes/paneer-butter-masala.jpg" },
-  { label: "Chinese", cuisine: "Chinese", img: "/assets/dishes/veg-hakka-noodles.jpg" },
-  { label: "Street Food", cuisine: "Street Food", img: "/assets/dishes/pani-puri-platter.jpg" },
-  { label: "Healthy", cuisine: "Healthy", img: "/assets/dishes/grilled-paneer-harvest-salad.jpg" },
-  { label: "Seafood", cuisine: "Seafood", img: "/assets/dishes/prawn-ghee-roast.jpg" },
-  { label: "Desserts", cuisine: "Desserts", img: "/assets/dishes/warm-gulab-jamun.jpg" },
+  { label: "Biryani", cuisine: "Biryani", img: "/assets/dishes_webp/biryani/hyderabadi-chicken-biryani.webp" },
+  { label: "South Indian", cuisine: "South Indian", img: "/assets/dishes_webp/south-indian/mysore-masala-dosa.webp" },
+  { label: "North Indian", cuisine: "North Indian", img: "/assets/dishes_webp/north-indian/paneer-butter-masala.webp" },
+  { label: "Chinese", cuisine: "Chinese", img: "/assets/dishes_webp/chinese/veg-hakka-noodles.webp" },
+  { label: "Street Food", cuisine: "Street Food", img: "/assets/dishes_webp/street-food/pani-puri.webp" },
+  { label: "Healthy", cuisine: "Healthy", img: "/assets/dishes_webp/healthy/paneer-tikka-salad.webp" },
+  { label: "Seafood", cuisine: "Seafood", img: "/assets/dishes_webp/seafood/prawn-curry.webp" },
+  { label: "Desserts", cuisine: "Desserts", img: "/assets/dishes_webp/desserts/gulab-jamun.webp" },
 ];
 
 const AI_QUICK_PROMPTS = [

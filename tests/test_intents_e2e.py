@@ -11,6 +11,7 @@ from sqlalchemy import select
 from app.db.session import get_session_factory
 from app.models.dish import Dish
 from app.models.restaurant import Restaurant
+from app.schemas.address import DeliveryAddressDetails
 from app.schemas.auth import RegisterRequest
 from app.schemas.order import OrderPlaceRequest
 from app.services import auth_service, cart_service, catalog_service, order_service
@@ -97,6 +98,17 @@ def test_dataset_intents_constraints_end_to_end(seeded_database) -> None:
                 cart_service.add_to_cart(session, user, dish_id=safe_dish.id, quantity=qty)
                 preview = order_service.preview_order(session, user)
                 assert preview.requires_high_value_reconfirmation is True
+                valid_addr = DeliveryAddressDetails(
+                    full_name=f"Intent User {intent['id']}",
+                    mobile_number="9876543210",
+                    house_number="Flat 101",
+                    street_name="10 Main St",
+                    locality="Central Area",
+                    city=profile["city"],
+                    district=f"{profile['city']} District",
+                    state="Karnataka",
+                    pin_code="560001",
+                )
                 with pytest.raises(HighValueConfirmationRequiredError):
                     order_service.place_order(
                         session,
@@ -104,6 +116,7 @@ def test_dataset_intents_constraints_end_to_end(seeded_database) -> None:
                         OrderPlaceRequest(
                             confirmation_id=preview.confirmation_id,
                             confirm_high_value=False,
+                            delivery_address_details=valid_addr,
                         ),
                     )
                 placed = order_service.place_order(
@@ -113,6 +126,7 @@ def test_dataset_intents_constraints_end_to_end(seeded_database) -> None:
                         confirmation_id=preview.confirmation_id,
                         confirm_high_value=True,
                         confirm_budget_override=True,
+                        delivery_address_details=valid_addr,
                     ),
                 )
                 assert placed.high_value_confirmed is True

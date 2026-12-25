@@ -1,0 +1,13 @@
+{
+  "total_active_dishes": 2118,
+  "unique_dish_names": 230,
+  "total_unique_image_paths": 329,
+  "unique_raster_image_files": 329,
+  "reused_photograph_paths": 329,
+  "exact_duplicate_file_groups": 0,
+  "exact_duplicate_files": {},
+  "category_fallback_items": 0,
+  "missing_images": 0,
+  "invalid_image_paths": 0,
+  "csv_report": "C:\\Users\\Dell\\OneDrive\\Desktop\\twiggy-genie\\docs\\IMAGE_AUDIT_REPORT.csv"
+}

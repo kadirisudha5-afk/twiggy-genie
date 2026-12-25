@@ -8,6 +8,19 @@ export type OrderLifecycleStatus =
   | "DELIVERED"
   | "CANCELLED";
 
+export interface DeliveryAddressDetails {
+  full_name: string;
+  mobile_number: string;
+  house_number: string;
+  street_name: string;
+  locality: string;
+  landmark?: string | null;
+  city: string;
+  district: string;
+  state: string;
+  pin_code: string;
+}
+
 export interface ApiErrorPayload {
   error: string;
   detail: string;
@@ -23,6 +36,7 @@ export interface UserProfile {
   allergens: string[];
   city: string;
   delivery_address: string;
+  saved_address_details?: DeliveryAddressDetails | null;
   lat: number | null;
   lng: number | null;
   default_budget_inr: number | null;
@@ -68,6 +82,7 @@ export interface UserProfileUpdatePayload {
   allergens?: string[];
   city?: string;
   delivery_address?: string;
+  saved_address_details?: DeliveryAddressDetails | null;
   default_budget_inr?: number | null;
 }
 
@@ -170,6 +185,7 @@ export interface OrderPreview {
   restaurant_is_open: boolean;
   delivery_address: string;
   delivery_city: string;
+  delivery_address_details?: DeliveryAddressDetails | null;
   items: OrderPreviewItem[];
   subtotal_inr: number;
   delivery_fee_inr: number;
@@ -192,6 +208,7 @@ export interface OrderPlacePayload {
   confirm_budget_override: boolean;
   max_budget_inr?: number | null;
   delivery_address?: string | null;
+  delivery_address_details?: DeliveryAddressDetails;
   special_instructions?: string | null;
   idempotency_key?: string | null;
 }
@@ -222,6 +239,7 @@ export interface Order {
   status: OrderLifecycleStatus;
   delivery_address: string;
   delivery_city: string;
+  delivery_address_details?: DeliveryAddressDetails | null;
   subtotal_inr: number;
   delivery_fee_inr: number;
   taxes_inr: number;
@@ -245,6 +263,7 @@ export interface OrderTrack {
   restaurant_name: string | null;
   restaurant_image_url?: string | null;
   delivery_address: string;
+  delivery_address_details?: DeliveryAddressDetails | null;
   estimated_eta_minutes: number;
   updated_at: string;
   events: OrderStatusEvent[];

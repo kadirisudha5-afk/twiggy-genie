@@ -20,6 +20,7 @@ from app.schemas.auth import (
     TokenResponse,
     UserProfileUpdate,
 )
+from app.services.address_validator import format_delivery_address, validate_delivery_address
 from app.services.exceptions import AuthenticationError, ConflictError, NotFoundError
 from app.services.geo import CITY_CENTROIDS
 
@@ -125,6 +126,22 @@ def get_user_by_id(session: Session, user_id: str) -> User:
 def update_user_profile(session: Session, user: User, payload: UserProfileUpdate) -> User:
     """Update authenticated user's profile fields."""
     updates = payload.model_dump(exclude_unset=True)
+    if "saved_address_details" in updates:
+        addr_raw = updates.pop("saved_address_details")
+        if addr_raw is None:
+            user.saved_address_details = None
+        else:
+            validated_addr = validate_delivery_address(addr_raw)
+            persisted_addr = {
+                k: v for k, v in validated_addr.items() if k != "special_instructions"
+            }
+            user.saved_address_details = persisted_addr
+            user.delivery_address = format_delivery_address(persisted_addr)
+            if "full_name" not in updates:
+                user.full_name = persisted_addr["full_name"]
+            if "phone" not in updates:
+                user.phone = persisted_addr["mobile_number"]
+
     for field, value in updates.items():
         if isinstance(value, str):
             value = value.strip()

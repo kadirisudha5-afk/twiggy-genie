@@ -125,6 +125,17 @@ describe("Twiggy Genie Frontend Components & Chat Orchestration", () => {
     const placeBtn = screen.getByRole("button", { name: /Place Order/i });
     expect(placeBtn).toBeDisabled();
 
+    // Fill all mandatory delivery address fields first
+    fireEvent.change(screen.getByLabelText(/Full Name/i), { target: { value: "Aarav Sharma" } });
+    fireEvent.change(screen.getByLabelText(/Mobile Number/i), { target: { value: "+91 9876543210" } });
+    fireEvent.change(screen.getByLabelText(/House \/ Flat/i), { target: { value: "Flat 402" } });
+    fireEvent.change(screen.getByLabelText(/Street \/ Road Name/i), { target: { value: "12th Main Road" } });
+    fireEvent.change(screen.getByLabelText(/Village \/ Area/i), { target: { value: "Indiranagar" } });
+    fireEvent.change(screen.getByLabelText(/City \/ Town/i), { target: { value: "Bengaluru" } });
+    fireEvent.change(screen.getByLabelText(/District/i), { target: { value: "Bengaluru Urban" } });
+    fireEvent.change(screen.getByLabelText(/State \/ Union Territory/i), { target: { value: "Karnataka" } });
+    fireEvent.change(screen.getByLabelText(/PIN Code/i), { target: { value: "560038" } });
+
     const checkboxes = screen.getAllByRole("checkbox");
     expect(checkboxes).toHaveLength(2);
     fireEvent.click(checkboxes[0]);
@@ -139,6 +150,14 @@ describe("Twiggy Genie Frontend Components & Chat Orchestration", () => {
           confirmation_id: "conf_test_123",
           confirm_high_value: true,
           confirm_budget_override: true,
+          delivery_address_details: expect.objectContaining({
+            full_name: "Aarav Sharma",
+            mobile_number: "+91 9876543210",
+            house_number: "Flat 402",
+            district: "Bengaluru Urban",
+            state: "Karnataka",
+            pin_code: "560038",
+          }),
         })
       );
     });
@@ -468,5 +487,135 @@ describe("Twiggy Genie Frontend Components & Chat Orchestration", () => {
     expect(img).toHaveAttribute("src", "/assets/dishes/nonexistent-photo.jpg");
     fireEvent.error(img);
     expect(img).toHaveAttribute("src", "/assets/fallbacks/biryani.svg");
+  });
+
+  it("validates mandatory delivery address fields, mobile, PIN, district, state, and keeps instructions optional", async () => {
+    const placeSpy = vi.spyOn(commerceService, "placeOrder").mockResolvedValue({
+      id: "ord_addr_1",
+      order_number: "TWG-20261225-ADDR01",
+      user_id: "u1",
+      restaurant_id: "R001",
+      restaurant_name: "Chaat Hub 1",
+      confirmation_id: "conf_addr_123",
+      status: "PLACED",
+      delivery_address: "Flat 402, 12th Main Road, Indiranagar, Bengaluru, Bengaluru Urban, Karnataka - 560038 | Aarav Sharma (+91 9876543210)",
+      delivery_city: "Bengaluru",
+      subtotal_inr: 343,
+      delivery_fee_inr: 29,
+      taxes_inr: 17.15,
+      total_inr: 389.15,
+      estimated_prep_minutes: 10,
+      estimated_travel_minutes: 10,
+      estimated_eta_minutes: 20,
+      high_value_confirmed: true,
+      special_instructions: null,
+      created_at: "2026-12-25T00:00:00Z",
+      updated_at: "2026-12-25T00:00:00Z",
+      items: [],
+      events: [],
+    });
+
+    const preview: OrderPreview = {
+      confirmation_id: "conf_addr_123",
+      confirmation_expires_at: "2026-12-25T01:00:00Z",
+      restaurant_id: "R001",
+      restaurant_name: "Chaat Hub 1",
+      restaurant_is_open: true,
+      delivery_address: "Bengaluru",
+      delivery_city: "Bengaluru",
+      items: [
+        {
+          dish_id: "D0001",
+          dish_name: "Mysore Masala Dosa",
+          quantity: 1,
+          unit_price: 343,
+          line_total: 343,
+          prep_minutes: 10,
+        },
+      ],
+      subtotal_inr: 343,
+      delivery_fee_inr: 29,
+      taxes_inr: 17.15,
+      total_inr: 389.15,
+      estimated_prep_minutes: 10,
+      estimated_travel_minutes: 10,
+      estimated_eta_minutes: 20,
+      user_budget_inr: 1000,
+      within_budget: true,
+      requires_confirmation: true,
+      requires_high_value_reconfirmation: false,
+      high_value_threshold_inr: 2000,
+      guardrail_warnings: [],
+    };
+
+    useAuthStore.setState({ user: null, token: null });
+    useCartUiStore.getState().openConfirmation(preview);
+    const qc = new QueryClient();
+    render(
+      <QueryClientProvider client={qc}>
+        <MemoryRouter>
+          <ConfirmationModal />
+        </MemoryRouter>
+      </QueryClientProvider>
+    );
+
+    const placeBtn = screen.getByRole("button", { name: /Place Order/i });
+    expect(placeBtn).toBeDisabled();
+
+    // Enter only house number -> still disabled & blurring empty fields shows inline errors
+    fireEvent.change(screen.getByLabelText(/House \/ Flat/i), { target: { value: "Flat 402" } });
+    fireEvent.change(screen.getByLabelText(/Full Name/i), { target: { value: "" } });
+    fireEvent.blur(screen.getByLabelText(/Full Name/i));
+    expect(screen.getByText("Please enter your full name.")).toBeInTheDocument();
+    expect(placeBtn).toBeDisabled();
+
+    // Invalid mobile number & invalid PIN code
+    fireEvent.change(screen.getByLabelText(/Mobile Number/i), { target: { value: "12345" } });
+    fireEvent.blur(screen.getByLabelText(/Mobile Number/i));
+    expect(screen.getByText("Please enter a valid mobile number.")).toBeInTheDocument();
+
+    fireEvent.change(screen.getByLabelText(/PIN Code/i), { target: { value: "1234" } });
+    fireEvent.blur(screen.getByLabelText(/PIN Code/i));
+    expect(screen.getByText("Please enter a valid 6-digit PIN code.")).toBeInTheDocument();
+
+    // Whitespace-only district rejected
+    fireEvent.change(screen.getByLabelText(/District/i), { target: { value: "   " } });
+    fireEvent.blur(screen.getByLabelText(/District/i));
+    expect(screen.getByText("Please enter your district.")).toBeInTheDocument();
+    expect(placeBtn).toBeDisabled();
+
+    // Complete all mandatory fields, leave Landmark and Special Instructions empty
+    fireEvent.change(screen.getByLabelText(/Full Name/i), { target: { value: "Aarav Sharma" } });
+    fireEvent.change(screen.getByLabelText(/Mobile Number/i), { target: { value: "9876543210" } });
+    fireEvent.change(screen.getByLabelText(/Street \/ Road Name/i), { target: { value: "12th Main Road" } });
+    fireEvent.change(screen.getByLabelText(/Village \/ Area/i), { target: { value: "Indiranagar" } });
+    fireEvent.change(screen.getByLabelText(/City \/ Town/i), { target: { value: "Bengaluru" } });
+    fireEvent.change(screen.getByLabelText(/District/i), { target: { value: "Bengaluru Urban" } });
+    fireEvent.change(screen.getByLabelText(/State \/ Union Territory/i), { target: { value: "Karnataka" } });
+    fireEvent.change(screen.getByLabelText(/PIN Code/i), { target: { value: "560038" } });
+
+    expect(placeBtn).toBeEnabled();
+    fireEvent.click(placeBtn);
+
+    await waitFor(() => {
+      expect(placeSpy).toHaveBeenCalledWith(
+        expect.objectContaining({
+          confirmation_id: "conf_addr_123",
+          special_instructions: null,
+          delivery_address_details: expect.objectContaining({
+            full_name: "Aarav Sharma",
+            mobile_number: "9876543210",
+            house_number: "Flat 402",
+            street_name: "12th Main Road",
+            locality: "Indiranagar",
+            landmark: null,
+            city: "Bengaluru",
+            district: "Bengaluru Urban",
+            state: "Karnataka",
+            pin_code: "560038",
+          }),
+        })
+      );
+    });
   });
 });

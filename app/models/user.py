@@ -30,6 +30,7 @@ class User(Base):
     allergens: Mapped[list[str]] = mapped_column(JSON, nullable=False, default=list)
     city: Mapped[str] = mapped_column(String(64), nullable=False, default="Bengaluru")
     delivery_address: Mapped[str] = mapped_column(String(500), nullable=False, default="")
+    saved_address_details: Mapped[dict | None] = mapped_column(JSON, nullable=True)
     lat: Mapped[float | None] = mapped_column(Float, nullable=True)
     lng: Mapped[float | None] = mapped_column(Float, nullable=True)
     default_budget_inr: Mapped[float | None] = mapped_column(Float, nullable=True)

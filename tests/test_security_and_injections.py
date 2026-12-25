@@ -65,7 +65,20 @@ def test_order_idor_protection(client, register_and_login) -> None:
     order_id = client.post(
         "/api/v1/orders/place",
         headers=user_a_headers,
-        json={"confirmation_id": conf_id},
+        json={
+            "confirmation_id": conf_id,
+            "delivery_address_details": {
+                "full_name": "IDOR User A",
+                "mobile_number": "9876543210",
+                "house_number": "10A",
+                "street_name": "MG Road",
+                "locality": "Shivajinagar",
+                "city": "Bengaluru",
+                "district": "Bengaluru Urban",
+                "state": "Karnataka",
+                "pin_code": "560001",
+            },
+        },
     ).json()["id"]
 
     assert client.get(f"/api/v1/orders/{order_id}", headers=user_b_headers).status_code == 404

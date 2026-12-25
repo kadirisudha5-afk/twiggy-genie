@@ -6,6 +6,8 @@ from datetime import datetime
 
 from pydantic import BaseModel, Field
 
+from app.schemas.address import DeliveryAddressDetails
+
 
 class OrderPreviewRequest(BaseModel):
     delivery_address: str | None = Field(default=None, max_length=500)
@@ -21,6 +23,7 @@ class OrderPreviewOut(BaseModel):
     restaurant_is_open: bool
     delivery_address: str
     delivery_city: str
+    delivery_address_details: DeliveryAddressDetails | None = None
     items: list[dict[str, object]]
     subtotal_inr: float
     delivery_fee_inr: float
@@ -53,6 +56,7 @@ class OrderPlaceRequest(BaseModel):
     )
     max_budget_inr: float | None = Field(default=None, gt=0.0)
     delivery_address: str | None = Field(default=None, max_length=500)
+    delivery_address_details: DeliveryAddressDetails | None = None
     special_instructions: str | None = Field(default=None, max_length=500)
     idempotency_key: str | None = Field(default=None, min_length=4, max_length=128)
 
@@ -83,6 +87,7 @@ class OrderOut(BaseModel):
     status: str
     delivery_address: str
     delivery_city: str
+    delivery_address_details: DeliveryAddressDetails | None = None
     subtotal_inr: float
     delivery_fee_inr: float
     taxes_inr: float
@@ -106,6 +111,7 @@ class OrderTrackOut(BaseModel):
     restaurant_name: str | None = None
     restaurant_image_url: str | None = None
     delivery_address: str
+    delivery_address_details: DeliveryAddressDetails | None = None
     estimated_eta_minutes: int
     updated_at: datetime
     events: list[OrderStatusEventOut] = Field(default_factory=list)
