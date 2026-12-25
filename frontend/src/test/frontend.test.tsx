@@ -16,6 +16,7 @@ import { RestaurantsPage } from "../pages/RestaurantsPage";
 import { useAuthStore } from "../store/authStore";
 import { useCartUiStore } from "../store/cartUiStore";
 import { streamGenieChat } from "../services/chatService";
+import { resolveApiBaseUrl } from "../services/apiClient";
 import { authService } from "../services/authService";
 import { commerceService } from "../services/commerceService";
 import type { OrderPreview, UserProfile } from "../types/api";
@@ -617,5 +618,16 @@ describe("Twiggy Genie Frontend Components & Chat Orchestration", () => {
         })
       );
     });
+  });
+
+  it("resolves dev proxy vs Render production API base URL without duplicate /api prefixes", () => {
+    expect(resolveApiBaseUrl(true, "https://twiggy-genie-4wls.onrender.com")).toBe("");
+    expect(resolveApiBaseUrl(false, "")).toBe("https://twiggy-genie-4wls.onrender.com");
+    expect(resolveApiBaseUrl(false, "https://twiggy-genie-4wls.onrender.com/")).toBe(
+      "https://twiggy-genie-4wls.onrender.com"
+    );
+    expect(resolveApiBaseUrl(false, "https://twiggy-genie-4wls.onrender.com/api/")).toBe(
+      "https://twiggy-genie-4wls.onrender.com"
+    );
   });
 });

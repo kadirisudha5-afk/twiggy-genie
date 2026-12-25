@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { useAuthStore } from "../store/authStore";
 import { useCartUiStore } from "../store/cartUiStore";
+import { API_BASE_URL } from "../services/apiClient";
 import { commerceService } from "../services/commerceService";
 import { getRecentRestaurants } from "../utils/locationStorage";
 import { Navbar } from "../components/layout/Navbar";
@@ -193,9 +194,11 @@ export function LandingPage() {
                 />
                 <span className="text-stone-600">
                   {backendHealthy === true
-                    ? "Backend API Online (http://127.0.0.1:8000)"
+                    ? `Backend API Online (${API_BASE_URL || "http://127.0.0.1:8000"})`
                     : backendHealthy === false
-                      ? "Backend API Offline — start uvicorn app.main:app on port 8000"
+                      ? import.meta.env.DEV
+                        ? "Backend API Offline — start uvicorn app.main:app on port 8000"
+                        : `Backend API Offline (${API_BASE_URL})`
                       : "Checking backend connectivity..."}
                 </span>
               </div>

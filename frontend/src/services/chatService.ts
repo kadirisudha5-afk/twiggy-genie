@@ -1,4 +1,4 @@
-import { getStoredToken } from "./apiClient";
+import { API_BASE_URL, getStoredToken } from "./apiClient";
 import type {
   ChatMessageItem,
   ToolCallTraceEntry,
@@ -21,9 +21,7 @@ export async function streamGenieChat(
   callbacks: StreamCallbacks
 ): Promise<{ cartOrOrderMutated: boolean }> {
   const token = getStoredToken();
-  const baseUrl = import.meta.env.DEV
-    ? ""
-    : import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000";
+  const baseUrl = API_BASE_URL;
 
   const response = await fetch(`${baseUrl}/api/v1/chat/stream`, {
     method: "POST",

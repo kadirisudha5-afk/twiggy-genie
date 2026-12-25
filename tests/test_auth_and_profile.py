@@ -161,3 +161,21 @@ def test_signup_integrity_error_rolls_back_and_returns_409(monkeypatch, client) 
             register_user(session, req)
     finally:
         session.close()
+
+
+def test_cors_allows_vercel_and_localhost_origins(client) -> None:
+    for origin in (
+        "https://twiggy-genie.vercel.app",
+        "https://twiggy-genie-preview-123.vercel.app",
+        "http://localhost:5173",
+    ):
+        resp = client.options(
+            "/api/v1/auth/signup",
+            headers={
+                "Origin": origin,
+                "Access-Control-Request-Method": "POST",
+                "Access-Control-Request-Headers": "content-type,authorization",
+            },
+        )
+        assert resp.status_code == 200, f"Preflight failed for {origin}: {resp.text}"
+        assert resp.headers.get("access-control-allow-origin") == origin

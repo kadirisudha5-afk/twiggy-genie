@@ -23,11 +23,27 @@ export function setStoredToken(token: string | null): void {
   }
 }
 
+const PRODUCTION_API_BASE_URL = "https://twiggy-genie-4wls.onrender.com";
+
+export function resolveApiBaseUrl(
+  isDev: boolean = import.meta.env.DEV,
+  configuredUrl: string = import.meta.env.VITE_API_BASE_URL || ""
+): string {
+  if (isDev) {
+    return "";
+  }
+  const configured = configuredUrl.trim();
+  const raw = configured || PRODUCTION_API_BASE_URL;
+  return raw.replace(/\/+$/, "").replace(/\/api$/i, "");
+}
+
+export const API_BASE_URL = resolveApiBaseUrl();
+
 // In Vite dev, relative `/api/...` routes proxy cleanly to `http://127.0.0.1:8000`
-// avoiding cross-origin preflight friction; VITE_API_BASE_URL can override for deployed builds.
+// avoiding cross-origin preflight friction; deployed builds target VITE_API_BASE_URL or Render.
 export const apiClient = axios.create({
-  baseURL: import.meta.env.DEV ? "" : (import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000"),
-  timeout: 15000,
+  baseURL: API_BASE_URL,
+  timeout: 45000,
   headers: {
     "Content-Type": "application/json",
   },
@@ -81,11 +97,21 @@ export function parseApiError(err: unknown): ApiRequestError {
       }
     }
     if (status === 0) {
-      return new ApiRequestError("Unable to reach Twiggy Genie backend. Ensure the API server is running on port 8000.", 0, "network_error");
+      const targetHint = import.meta.env.DEV
+        ? "Ensure the API server is running on port 8000."
+        : `Could not connect to ${API_BASE_URL}. Please check network connectivity or backend CORS settings.`;
+      return new ApiRequestError(
+        `Unable to reach Twiggy Genie backend. ${targetHint}`,
+        0,
+        "network_error"
+      );
     }
     if (status >= 500) {
+      const serverHint = import.meta.env.DEV
+        ? "Ensure the backend server on port 8000 is running and healthy."
+        : "The backend server returned an error. Please try again shortly.";
       return new ApiRequestError(
-        "Server error (HTTP " + status + "). Ensure the backend server on port 8000 is running and healthy.",
+        `Server error (HTTP ${status}). ${serverHint}`,
         status,
         "server_error"
       );
